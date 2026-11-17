@@ -1,0 +1,37 @@
+{
+ "description": "Size-matched control for the cross-topic test (16 November 2026). The cross-topic copy trains on the 21 research chats and is scored on the 14 trip chats. Each control copy also trains on 21 chats, 14 research chats (a fixed random draw, seed 0) and 7 trip chats, and is scored on the other 7 trip chats. The two controls together score every trip message with a copy that never saw its chat.",
+ "trip_half_1": [
+  "2d2d7772-167e-4a55-a0ab-fe72d5e9353d",
+  "5df03f0a-5272-4ce1-8ed3-ce0514964629",
+  "60fbcdcd-70d9-466e-a7dc-c3eb5e182b4c",
+  "8385665b-7075-470e-aea9-0069df9ac823",
+  "bd99528c-f40b-4669-ae67-6c520d2b6569",
+  "ccd553b5-4620-4b3e-942f-e567f107dc9d",
+  "df4af6f2-7344-4e8b-8d8f-8de932430482"
+ ],
+ "trip_half_2": [
+  "27ba878b-9e2d-4ded-922e-06f5f1b7e043",
+  "82b3f631-0088-4b06-98fb-21fb6bc64d0f",
+  "948836d0-5f52-468c-953b-1c7296124ee6",
+  "9a27559d-b0ef-4b52-a04e-d8649bfba502",
+  "afe69e81-00b8-4b6a-8ce5-544cdb4cdb90",
+  "ec8bdcf0-9832-4015-8550-5f07a133cc79",
+  "f3053c28-09dd-4ff5-9ef6-8a6a8378eccc"
+ ],
+ "research_14": [
+  "0cd1e1b5-ae1e-474c-a0c9-1ab6765a1f43",
+  "1bd159d2-4173-4246-9e29-5eafe54df9ed",
+  "47254139-da49-4e6e-9744-140abc6f1ca4",
+  "48130a4e-caa2-49a6-9525-2ffd7083d3f7",
+  "4b19937c-1b65-4d76-925d-04aea45414cd",
+  "5a035b43-d202-4ff2-8a5b-42062791eadc",
+  "78809566-1da7-4270-a2c9-af4a82d0503e",
+  "91c13d0a-6321-42e7-a155-d1d8738f0986",
+  "957ab7e8-8097-4db8-a2eb-5802984fec5b",
+  "a98b53c8-cd42-4bfe-8c86-41cfe82375ed",
+  "c37b5614-b837-41e8-a8f1-4eac7b0e12b0",
+  "e91ed972-1764-4bac-acc9-9987cb8b162c",
+  "ea40760a-c4a5-40bd-94f0-9f63a380206e",
+  "f579ff68-0f5f-4dd1-af25-42596633fb1e"
+ ]
+}

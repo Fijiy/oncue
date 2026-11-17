@@ -15,6 +15,7 @@ Code, frozen cross-validation split, saved per-turn model outputs, verification 
 │   └── independent_check/       # Independent scorer implementation (0 differences across 9 test sets)
 ├── run/
 │   ├── split.json               # Frozen 5-fold scenario-stratified conversation split (35 chats)
+│   ├── split_scenario.json      # Scenario split (21 literature chats vs. 14 trip-planning chats)
 │   ├── results.json             # Aggregated metrics and 95% bootstrap intervals reported in the paper
 │   ├── code/
 │   │   ├── oncue_common.py      # Streaming WAIT/POST multi-turn format & exact first-post objective
@@ -27,6 +28,7 @@ Code, frozen cross-validation split, saved per-turn model outputs, verification 
 │   │   ├── mmlu.py              # Zero-shot evaluation on full MMLU (14,042 test questions)
 │   │   ├── causality_check.py   # Verifies exact left-to-right causal masking at decision slots
 │   │   ├── make_split.py        # Deterministic construction of run/split.json
+│   │   ├── make_cross_topic_splits.py # Prepares size-matched cross-scenario control subsets
 │   │   ├── leak_checks.py       # Verifies zero cross-fold transcript, turn, or message overlap
 │   │   └── assemble_results.py  # Rebuilds run/results.json from saved logits in run/out/
 │   └── out/                     # Saved per-turn logits and evaluation outputs for all 5 folds & controls
@@ -65,7 +67,8 @@ python3 -I figures/make_fig_message_turns.py
 | Message-hidden ablation | 5.2 [4.7, 5.6] | 4.9 | 26.4 | 36.7 | 12.2 |
 | Wrong-message control | 8.9 [6.1, 11.8] | 0.0 | 9.3 | 0.2 | 97.1 |
 | Untuned Qwen3.5-9B (our format) | 6.4 [5.3, 7.6] | 5.9 | 25.4 | 50.3 | 12.4 |
-| Untuned Qwen3.5-9B (PITCH JSON prompt) | 11.6 [10.0, 13.3] | 11.5 | 39.0 | 56.0 | 0.9 |
+| Untuned Qwen3.5-9B (PITCH JSON prompt) | 11.6 [10.0, 13.3] | 11.5 | 39.0 | 56.0 | 1.4 |
+| Cross-scenario transfer (all 384, unseen topic) | 42.2 [38.3, 46.1] | 40.9 | 73.5 | 8.6 | 14.3 |
 
 ## Reproducing Training and Evaluation from Scratch (GPU)
 
@@ -106,12 +109,30 @@ for k in 0 1 2 3 4; do
   python run/code/mmlu.py --model Qwen/Qwen3.5-9B --which full       --adapter run/out/CV_f$k/adapter --out run/out/mmlu_full_tuned_f$k.json
 done
 
-# 3. Untuned Qwen3.5-9B baselines (PITCH JSON replay prompt & full MMLU)
+# 3. Cross-scenario transfer & size-matched 21-chat controls
+python run/code/train.py --model Qwen/Qwen3.5-9B \
+    --data data/pitch/pitch-benchmark-data.json --split run/split_scenario.json \
+    --fold 1 --loss fp --chat_mix run/out/chat_mix.jsonl \
+    --eval_epochs first_last --out run/out/XT_train_scholar_test_trip
+python run/code/train.py --model Qwen/Qwen3.5-9B \
+    --data data/pitch/pitch-benchmark-data.json --split run/split_scenario.json \
+    --fold 0 --loss fp --chat_mix run/out/chat_mix.jsonl \
+    --eval_epochs first_last --out run/out/XT_train_trip_test_scholar
+
+python3 -I run/code/make_cross_topic_splits.py
+for c in A B; do
+  python run/code/train.py --model Qwen/Qwen3.5-9B \
+      --data run/out/xt_control/data_ctrl$c.json --split run/out/xt_control/split_ctrl$c.json \
+      --fold 0 --loss fp --chat_mix run/out/chat_mix.jsonl \
+      --eval_epochs first_last --out run/out/XT_control_$c
+done
+
+# 4. Untuned Qwen3.5-9B baselines (PITCH JSON replay prompt & full MMLU)
 python run/code/zeroshot_pitch.py --model Qwen/Qwen3.5-9B     --data data/pitch/pitch-benchmark-data.json --out run/out/zeroshot_pitch_base.json
 python run/code/zeroshot_pitch_allturns.py --model Qwen/Qwen3.5-9B     --data data/pitch/pitch-benchmark-data.json     --prev run/out/zeroshot_pitch_base.json --out run/out/zeroshot_pitch_base_allturns.json
 python run/code/mmlu.py --model Qwen/Qwen3.5-9B --which full --out run/out/mmlu_full_base.json
 
-# 4. Aggregate all metrics into run/results.json
+# 5. Aggregate all metrics into run/results.json
 python3 -I run/code/assemble_results.py
 ```
 

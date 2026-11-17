@@ -7,3 +7,4 @@ dl/
 **/adapter/
 *.safetensors
 *.bin
+run/out/xt_control/data_ctrl*.json

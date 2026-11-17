@@ -472,6 +472,175 @@ if cvc:
     }
 R["answering_when_addressed"] = chat
 
+
+# 6. Cross-scenario transfer & size-matched trip controls (run/split_scenario.json, XT_*)
+conv_of_msg = {it["knowledge_item_id"]: it["conversation_id"] for it in raw}
+
+
+def _boot_grouped(per_m, by="conversation", seed=0, resamples=2000):
+    groups = {}
+    for m, v in per_m.items():
+        gkey = conv_of_msg[m] if by == "conversation" else m
+        groups.setdefault(gkey, []).extend(v if isinstance(v, list) else [v])
+    keys = sorted(groups)
+    rng = random.Random(seed)
+    mean_fn = lambda ks: sum(sum(groups[k]) for k in ks) / sum(len(groups[k]) for k in ks)
+    s = sorted(mean_fn([keys[rng.randrange(len(keys))] for _ in keys]) for _ in range(resamples))
+    return {
+        "value": round(100 * mean_fn(keys), 1),
+        "ci95": [
+            round(100 * s[int(0.025 * resamples)], 1),
+            round(100 * s[int(0.975 * resamples) - 1], 1),
+        ],
+    }
+
+
+def _xt_scored(z):
+    rec = sampled_records(z)
+    b = sampled_summary(rec)
+    b["per_message_expected"] = {
+        k: {
+            "ideal_paper_rows": round(v["ideal_paper"], 4),
+            "ideal_all_messages": round(v["ideal_all"], 4),
+            "window_paper_rows": round(v["window_paper"], 4),
+            "never_posted": round(v["never"], 4),
+        }
+        for k, v in rec.items()
+    }
+    return b
+
+
+XT = {
+    "what": (
+        "Cross-scenario transfer using run/split_scenario.json: one model trained on the 21 "
+        "scholarly literature chats and evaluated on the 14 trip-planning chats (158 messages), "
+        "and one trained on the 14 trip-planning chats and evaluated on the 21 scholarly chats "
+        "(226 messages), plus two size-matched controls on 21 mixed-scenario chats for the trip "
+        "evaluation (XT_control_A and XT_control_B)."
+    ),
+    "missing": [],
+}
+ref_cv = SD["oncue_cv"]
+unt_pp = SD["untuned_pitch_prompt"]
+all_xt_z = {}
+for name, d, sc, ntrain in (
+    ("trained_on_research_scored_on_trip", "XT_train_scholar_test_trip", "trip", 21),
+    ("trained_on_trip_scored_on_research", "XT_train_trip_test_scholar", "scholar", 14),
+):
+    q = os.path.join(OUT, d, "scores_ep3.json")
+    if not os.path.exists(q):
+        XT["missing"].append(d)
+        continue
+    z = {m: v["z"] for m, v in json.load(open(q, encoding="utf-8")).items()}
+    all_xt_z.update(z)
+    b = _xt_scored(z)
+    same = {"per_message_expected": {m: ref_cv["per_message_expected"][m] for m in z}}
+    pm = lambda blk, key: {m: blk["per_message_expected"][m][key] for m in z}
+    XT[name] = {
+        "training_chats": ntrain,
+        "scored_messages": len(z),
+        "paper_rows": b["paper_rows"],
+        "all_messages": b["all_messages"],
+        "ideal_turn_by_conversation": _boot_grouped(pm(b, "ideal_paper_rows"), "conversation"),
+        "papers_copies_on_the_same_messages": {
+            "ideal_paper_rows": ref_cv["by_scenario"][sc]["ideal_paper_rows"],
+            "ideal_by_conversation": _boot_grouped(pm(same, "ideal_paper_rows"), "conversation"),
+        },
+        "cross_topic_minus_papers_copies": sampled_paired(b, same),
+        "cross_topic_minus_papers_copies_by_conversation": _boot_grouped(
+            {
+                m: b["per_message_expected"][m]["ideal_paper_rows"]
+                - ref_cv["per_message_expected"][m]["ideal_paper_rows"]
+                for m in z
+            },
+            "conversation",
+        ),
+        "qwen_before_tuning_pitch_prompt_on_the_same_messages": unt_pp["by_scenario"][sc][
+            "ideal_paper_rows"
+        ],
+        "args": json.load(open(os.path.join(OUT, d, "args.json"), encoding="utf-8")),
+    }
+
+qa = os.path.join(OUT, "XT_control_A", "scores_ep3.json")
+qb = os.path.join(OUT, "XT_control_B", "scores_ep3.json")
+q1 = os.path.join(OUT, "XT_train_scholar_test_trip", "scores_ep3.json")
+if os.path.exists(qa) and os.path.exists(qb) and os.path.exists(q1):
+    zc = {}
+    for q in (qa, qb):
+        zc.update({m: v["z"] for m, v in json.load(open(q, encoding="utf-8")).items()})
+    zx = {m: v["z"] for m, v in json.load(open(q1, encoding="utf-8")).items()}
+    assert set(zc) == set(zx)
+    bc = _xt_scored(zc)
+    bx = _xt_scored(zx)
+    same = {"per_message_expected": {m: ref_cv["per_message_expected"][m] for m in zc}}
+    d_conv = lambda A_, B_: _boot_grouped(
+        {
+            m: A_["per_message_expected"][m]["ideal_paper_rows"]
+            - B_["per_message_expected"][m]["ideal_paper_rows"]
+            for m in zc
+        },
+        "conversation",
+    )
+    XT["same_size_control_on_trip_chats"] = {
+        "design": json.load(
+            open(os.path.join(OUT, "xt_control", "design.json"), encoding="utf-8")
+        )["description"],
+        "cross_topic_21_research_chats": {
+            "paper_rows": bx["paper_rows"]["anyones_ideal_turn"],
+            "by_conversation": _boot_grouped(
+                {m: bx["per_message_expected"][m]["ideal_paper_rows"] for m in zc}, "conversation"
+            ),
+            "all_messages": bx["all_messages"]["anyones_ideal_turn"],
+        },
+        "control_21_chats_of_both_topics": {
+            "paper_rows": bc["paper_rows"]["anyones_ideal_turn"],
+            "by_conversation": _boot_grouped(
+                {m: bc["per_message_expected"][m]["ideal_paper_rows"] for m in zc}, "conversation"
+            ),
+            "all_messages": bc["all_messages"]["anyones_ideal_turn"],
+            "window": bc["paper_rows"]["anyones_window"],
+            "premature": bc["paper_rows"]["premature"],
+        },
+        "papers_copies_28_chats_of_both_topics": {
+            "paper_rows": ref_cv["by_scenario"]["trip"]["ideal_paper_rows"]
+        },
+        "effect_of_never_seeing_the_topic__cross_topic_minus_control": {
+            "by_message": sampled_paired(bx, bc)["ideal_paper_rows"],
+            "by_conversation": d_conv(bx, bc),
+        },
+        "effect_of_fewer_training_chats__control_minus_papers_copies": {
+            "by_message": sampled_paired(bc, same)["ideal_paper_rows"],
+            "by_conversation": d_conv(bc, same),
+        },
+    }
+else:
+    XT["missing"].append("XT_control_A/B")
+
+if len(all_xt_z) == 384:
+    b_all = sampled_block(all_xt_z, "both cross-scenario models pooled across all 384 messages")
+    XT["both_together_384"] = {
+        "paper_rows": b_all["paper_rows"],
+        "all_messages": b_all["all_messages"],
+        "ideal_turn_by_conversation": _boot_grouped(
+            {m: b_all["per_message_expected"][m]["ideal_paper_rows"] for m in all_xt_z},
+            "conversation",
+        ),
+        "papers_copies": ref_cv["paper_rows"]["anyones_ideal_turn"],
+        "cross_topic_minus_papers_copies": sampled_paired(b_all, ref_cv),
+        "cross_topic_minus_papers_copies_by_conversation": _boot_grouped(
+            {
+                m: b_all["per_message_expected"][m]["ideal_paper_rows"]
+                - ref_cv["per_message_expected"][m]["ideal_paper_rows"]
+                for m in all_xt_z
+            },
+            "conversation",
+        ),
+        "best_published_setup": R["published"]["replay_best_configuration"],
+    }
+
+missing.extend(XT["missing"])
+R["cross_topic"] = XT
+
 R["missing"] = missing
 out_path = os.path.join(ROOT, "run", "results.json")
 json.dump(R, open(out_path, "w", encoding="utf-8"), indent=1)
@@ -495,3 +664,13 @@ for k in [
             f"prem={b['paper_rows']['premature']['value']:5.1f}  "
             f"never={b['all_messages']['never_posted']['value']:5.1f}"
         )
+
+if "both_together_384" in XT:
+    print(
+        f"{'cross_topic (all 384)':38s} n=384 "
+        f"ideal={XT['both_together_384']['paper_rows']['anyones_ideal_turn']['value']:5.1f} "
+        f"{XT['both_together_384']['paper_rows']['anyones_ideal_turn']['ci95']}  "
+        f"scholar->trip={XT['trained_on_research_scored_on_trip']['paper_rows']['anyones_ideal_turn']['value']:5.1f}  "
+        f"trip->scholar={XT['trained_on_trip_scored_on_research']['paper_rows']['anyones_ideal_turn']['value']:5.1f}  "
+        f"21-chat ctrl={XT['same_size_control_on_trip_chats']['control_21_chats_of_both_topics']['paper_rows']['value']:5.1f}"
+    )

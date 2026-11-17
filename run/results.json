@@ -18890,5 +18890,695 @@
    "folds": 5
   }
  },
+ "cross_topic": {
+  "what": "Cross-scenario transfer using run/split_scenario.json: one model trained on the 21 scholarly literature chats and evaluated on the 14 trip-planning chats (158 messages), and one trained on the 14 trip-planning chats and evaluated on the 21 scholarly chats (226 messages), plus two size-matched controls on 21 mixed-scenario chats for the trip evaluation (XT_control_A and XT_control_B).",
+  "missing": [],
+  "trained_on_research_scored_on_trip": {
+   "training_chats": 21,
+   "scored_messages": 158,
+   "paper_rows": {
+    "anyones_ideal_turn": {
+     "value": 41.0,
+     "ci95": [
+      35.1,
+      46.9
+     ],
+     "n": 158
+    },
+    "anyones_window": {
+     "value": 75.0,
+     "ci95": [
+      69.0,
+      80.4
+     ],
+     "n": 158
+    },
+    "unanimous_window": {
+     "value": 56.2,
+     "ci95": [
+      49.4,
+      63.3
+     ],
+     "n": 136
+    },
+    "premature": {
+     "value": 12.3,
+     "ci95": [
+      8.2,
+      16.9
+     ],
+     "n": 158
+    },
+    "late": {
+     "value": 1.5,
+     "ci95": [
+      0.6,
+      2.7
+     ],
+     "n": 158
+    },
+    "between_windows": {
+     "value": 0.2,
+     "ci95": [
+      0.0,
+      0.5
+     ],
+     "n": 158
+    },
+    "declined_agreed": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 158
+    },
+    "missed_entirely": {
+     "value": 11.0,
+     "ci95": [
+      7.2,
+      15.4
+     ],
+     "n": 158
+    }
+   },
+   "all_messages": {
+    "anyones_ideal_turn": {
+     "value": 41.0,
+     "ci95": [
+      35.1,
+      46.9
+     ],
+     "n": 158
+    },
+    "anyones_window": {
+     "value": 75.0,
+     "ci95": [
+      68.9,
+      80.4
+     ],
+     "n": 158
+    },
+    "unanimous_window": {
+     "value": 56.2,
+     "ci95": [
+      49.4,
+      63.3
+     ],
+     "n": 136
+    },
+    "never_posted": {
+     "value": 11.0,
+     "ci95": [
+      7.2,
+      15.4
+     ],
+     "n": 158
+    }
+   },
+   "ideal_turn_by_conversation": {
+    "value": 41.0,
+    "ci95": [
+     31.4,
+     48.6
+    ]
+   },
+   "papers_copies_on_the_same_messages": {
+    "ideal_paper_rows": {
+     "value": 52.6,
+     "ci95": [
+      46.8,
+      58.3
+     ],
+     "n": 158
+    },
+    "ideal_by_conversation": {
+     "value": 52.6,
+     "ci95": [
+      44.7,
+      59.2
+     ]
+    }
+   },
+   "cross_topic_minus_papers_copies": {
+    "n_messages": 158,
+    "ideal_paper_rows": {
+     "difference_points": -11.6,
+     "ci95": [
+      -16.5,
+      -7.1
+     ]
+    },
+    "ideal_all_messages": {
+     "difference_points": -11.3,
+     "ci95": [
+      -15.6,
+      -6.7
+     ]
+    },
+    "window_paper_rows": {
+     "difference_points": -6.9,
+     "ci95": [
+      -11.1,
+      -2.6
+     ]
+    },
+    "never_posted": {
+     "difference_points": -0.6,
+     "ci95": [
+      -3.3,
+      2.0
+     ]
+    }
+   },
+   "cross_topic_minus_papers_copies_by_conversation": {
+    "value": -11.6,
+    "ci95": [
+     -18.6,
+     -5.6
+    ]
+   },
+   "qwen_before_tuning_pitch_prompt_on_the_same_messages": {
+    "value": 8.8,
+    "ci95": [
+     6.6,
+     11.1
+    ],
+    "n": 158
+   },
+   "args": {
+    "model": "dl/qwen35_9b",
+    "data": "dl/pitch/pitch-benchmark-data.json",
+    "split": "code/split_scenario.json",
+    "fold": 1,
+    "out": "out/XT_train_scholar_test_trip",
+    "loss": "fp",
+    "omega": 0.0,
+    "r_never": 0.0,
+    "pos_weight": 1.0,
+    "bce_weight": 1.0,
+    "mass_weight": 0.2,
+    "lr": 0.0002,
+    "epochs": 3,
+    "accum": 8,
+    "warmup": 0.1,
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": "attn+mlp",
+    "seed": 0,
+    "blind": false,
+    "max_len": 7000,
+    "chat_mix": "dl/pitch/chat_mix.jsonl",
+    "chat_weight": 1.0,
+    "chat_n": 0,
+    "eval_epochs": "first_last",
+    "save_adapter": false,
+    "limit_train": 0,
+    "four_bit": false,
+    "device_map": "0",
+    "tiny_mmlu": false
+   }
+  },
+  "trained_on_trip_scored_on_research": {
+   "training_chats": 14,
+   "scored_messages": 226,
+   "paper_rows": {
+    "anyones_ideal_turn": {
+     "value": 43.1,
+     "ci95": [
+      37.7,
+      48.5
+     ],
+     "n": 226
+    },
+    "anyones_window": {
+     "value": 78.4,
+     "ci95": [
+      73.7,
+      82.8
+     ],
+     "n": 226
+    },
+    "unanimous_window": {
+     "value": 57.5,
+     "ci95": [
+      51.2,
+      63.9
+     ],
+     "n": 160
+    },
+    "premature": {
+     "value": 9.5,
+     "ci95": [
+      6.4,
+      12.7
+     ],
+     "n": 226
+    },
+    "late": {
+     "value": 1.0,
+     "ci95": [
+      0.4,
+      1.8
+     ],
+     "n": 226
+    },
+    "between_windows": {
+     "value": 0.5,
+     "ci95": [
+      0.1,
+      1.6
+     ],
+     "n": 226
+    },
+    "declined_agreed": {
+     "value": 2.7,
+     "ci95": [
+      1.2,
+      4.7
+     ],
+     "n": 226
+    },
+    "missed_entirely": {
+     "value": 10.6,
+     "ci95": [
+      7.7,
+      14.1
+     ],
+     "n": 226
+    }
+   },
+   "all_messages": {
+    "anyones_ideal_turn": {
+     "value": 40.4,
+     "ci95": [
+      35.3,
+      45.6
+     ],
+     "n": 226
+    },
+    "anyones_window": {
+     "value": 75.6,
+     "ci95": [
+      70.9,
+      80.2
+     ],
+     "n": 226
+    },
+    "unanimous_window": {
+     "value": 57.5,
+     "ci95": [
+      51.2,
+      63.9
+     ],
+     "n": 160
+    },
+    "never_posted": {
+     "value": 13.4,
+     "ci95": [
+      10.0,
+      17.0
+     ],
+     "n": 226
+    }
+   },
+   "ideal_turn_by_conversation": {
+    "value": 43.1,
+    "ci95": [
+     35.9,
+     50.2
+    ]
+   },
+   "papers_copies_on_the_same_messages": {
+    "ideal_paper_rows": {
+     "value": 48.2,
+     "ci95": [
+      43.1,
+      53.2
+     ],
+     "n": 226
+    },
+    "ideal_by_conversation": {
+     "value": 48.2,
+     "ci95": [
+      41.1,
+      54.8
+     ]
+    }
+   },
+   "cross_topic_minus_papers_copies": {
+    "n_messages": 226,
+    "ideal_paper_rows": {
+     "difference_points": -5.1,
+     "ci95": [
+      -8.4,
+      -1.9
+     ]
+    },
+    "ideal_all_messages": {
+     "difference_points": -5.0,
+     "ci95": [
+      -8.5,
+      -1.6
+     ]
+    },
+    "window_paper_rows": {
+     "difference_points": -2.7,
+     "ci95": [
+      -5.8,
+      0.1
+     ]
+    },
+    "never_posted": {
+     "difference_points": 0.4,
+     "ci95": [
+      -1.9,
+      2.9
+     ]
+    }
+   },
+   "cross_topic_minus_papers_copies_by_conversation": {
+    "value": -5.1,
+    "ci95": [
+     -8.8,
+     -1.8
+    ]
+   },
+   "qwen_before_tuning_pitch_prompt_on_the_same_messages": {
+    "value": 13.6,
+    "ci95": [
+     11.3,
+     16.1
+    ],
+    "n": 226
+   },
+   "args": {
+    "model": "dl/qwen35_9b",
+    "data": "dl/pitch/pitch-benchmark-data.json",
+    "split": "code/split_scenario.json",
+    "fold": 0,
+    "out": "out/XT_train_trip_test_scholar",
+    "loss": "fp",
+    "omega": 0.0,
+    "r_never": 0.0,
+    "pos_weight": 1.0,
+    "bce_weight": 1.0,
+    "mass_weight": 0.2,
+    "lr": 0.0002,
+    "epochs": 3,
+    "accum": 8,
+    "warmup": 0.1,
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": "attn+mlp",
+    "seed": 0,
+    "blind": false,
+    "max_len": 7000,
+    "chat_mix": "dl/pitch/chat_mix.jsonl",
+    "chat_weight": 1.0,
+    "chat_n": 0,
+    "eval_epochs": "first_last",
+    "save_adapter": false,
+    "limit_train": 0,
+    "four_bit": false,
+    "device_map": "0",
+    "tiny_mmlu": false
+   }
+  },
+  "same_size_control_on_trip_chats": {
+   "design": "Size-matched control for the cross-topic test (16 November 2026). The cross-topic copy trains on the 21 research chats and is scored on the 14 trip chats. Each control copy also trains on 21 chats, 14 research chats (a fixed random draw, seed 0) and 7 trip chats, and is scored on the other 7 trip chats. The two controls together score every trip message with a copy that never saw its chat.",
+   "cross_topic_21_research_chats": {
+    "paper_rows": {
+     "value": 41.0,
+     "ci95": [
+      35.1,
+      46.9
+     ],
+     "n": 158
+    },
+    "by_conversation": {
+     "value": 41.0,
+     "ci95": [
+      31.4,
+      48.6
+     ]
+    },
+    "all_messages": {
+     "value": 41.0,
+     "ci95": [
+      35.1,
+      46.9
+     ],
+     "n": 158
+    }
+   },
+   "control_21_chats_of_both_topics": {
+    "paper_rows": {
+     "value": 46.7,
+     "ci95": [
+      40.1,
+      53.2
+     ],
+     "n": 158
+    },
+    "by_conversation": {
+     "value": 46.7,
+     "ci95": [
+      37.2,
+      54.2
+     ]
+    },
+    "all_messages": {
+     "value": 46.6,
+     "ci95": [
+      40.0,
+      53.1
+     ],
+     "n": 158
+    },
+    "window": {
+     "value": 77.4,
+     "ci95": [
+      71.6,
+      83.2
+     ],
+     "n": 158
+    },
+    "premature": {
+     "value": 4.7,
+     "ci95": [
+      2.2,
+      7.5
+     ],
+     "n": 158
+    }
+   },
+   "papers_copies_28_chats_of_both_topics": {
+    "paper_rows": {
+     "value": 52.6,
+     "ci95": [
+      46.8,
+      58.3
+     ],
+     "n": 158
+    }
+   },
+   "effect_of_never_seeing_the_topic__cross_topic_minus_control": {
+    "by_message": {
+     "difference_points": -5.7,
+     "ci95": [
+      -10.5,
+      -1.1
+     ]
+    },
+    "by_conversation": {
+     "value": -5.7,
+     "ci95": [
+      -11.4,
+      -0.6
+     ]
+    }
+   },
+   "effect_of_fewer_training_chats__control_minus_papers_copies": {
+    "by_message": {
+     "difference_points": -5.9,
+     "ci95": [
+      -10.0,
+      -1.9
+     ]
+    },
+    "by_conversation": {
+     "value": -5.9,
+     "ci95": [
+      -11.1,
+      0.0
+     ]
+    }
+   }
+  },
+  "both_together_384": {
+   "paper_rows": {
+    "anyones_ideal_turn": {
+     "value": 42.2,
+     "ci95": [
+      38.3,
+      46.1
+     ],
+     "n": 384
+    },
+    "anyones_window": {
+     "value": 77.0,
+     "ci95": [
+      73.4,
+      80.5
+     ],
+     "n": 384
+    },
+    "unanimous_window": {
+     "value": 56.9,
+     "ci95": [
+      52.0,
+      61.5
+     ],
+     "n": 296
+    },
+    "premature": {
+     "value": 10.6,
+     "ci95": [
+      8.2,
+      13.3
+     ],
+     "n": 384
+    },
+    "late": {
+     "value": 1.2,
+     "ci95": [
+      0.7,
+      1.9
+     ],
+     "n": 384
+    },
+    "between_windows": {
+     "value": 0.4,
+     "ci95": [
+      0.0,
+      1.0
+     ],
+     "n": 384
+    },
+    "declined_agreed": {
+     "value": 1.6,
+     "ci95": [
+      0.6,
+      2.8
+     ],
+     "n": 384
+    },
+    "missed_entirely": {
+     "value": 10.8,
+     "ci95": [
+      8.5,
+      13.4
+     ],
+     "n": 384
+    }
+   },
+   "all_messages": {
+    "anyones_ideal_turn": {
+     "value": 40.6,
+     "ci95": [
+      36.8,
+      44.6
+     ],
+     "n": 384
+    },
+    "anyones_window": {
+     "value": 75.4,
+     "ci95": [
+      71.5,
+      78.9
+     ],
+     "n": 384
+    },
+    "unanimous_window": {
+     "value": 56.9,
+     "ci95": [
+      52.0,
+      61.5
+     ],
+     "n": 296
+    },
+    "never_posted": {
+     "value": 12.4,
+     "ci95": [
+      9.9,
+      15.2
+     ],
+     "n": 384
+    }
+   },
+   "ideal_turn_by_conversation": {
+    "value": 42.2,
+    "ci95": [
+     36.9,
+     47.5
+    ]
+   },
+   "papers_copies": {
+    "value": 50.0,
+    "ci95": [
+     46.2,
+     53.7
+    ],
+    "n": 384
+   },
+   "cross_topic_minus_papers_copies": {
+    "n_messages": 384,
+    "ideal_paper_rows": {
+     "difference_points": -7.8,
+     "ci95": [
+      -10.4,
+      -5.2
+     ]
+    },
+    "ideal_all_messages": {
+     "difference_points": -7.6,
+     "ci95": [
+      -10.3,
+      -5.0
+     ]
+    },
+    "window_paper_rows": {
+     "difference_points": -4.4,
+     "ci95": [
+      -6.9,
+      -1.9
+     ]
+    },
+    "never_posted": {
+     "difference_points": -0.0,
+     "ci95": [
+      -1.7,
+      1.7
+     ]
+    }
+   },
+   "cross_topic_minus_papers_copies_by_conversation": {
+    "value": -7.8,
+    "ci95": [
+     -11.8,
+     -4.6
+    ]
+   },
+   "best_published_setup": {
+    "name": "gemini-3.6-flash, reasoning",
+    "ideal": 32.8,
+    "scholar": 28.3,
+    "trip": 39.9
+   }
+  }
+ },
  "missing": []
 }
