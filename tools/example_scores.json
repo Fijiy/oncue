@@ -1,0 +1,316 @@
+{
+ "benchmark": {
+  "messages": 384,
+  "messages_with_unanimous_window": 296
+ },
+ "predictions": {
+  "scored": 384,
+  "messages_covered": 384,
+  "posted": 346,
+  "never_posted": 38,
+  "missing_from_file": 0,
+  "missing_handled_as": "error"
+ },
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "unit": "message",
+  "interval": "95% percentile"
+ },
+ "posted_only": {
+  "anyones_ideal_turn": {
+   "value": 0.04335260115606936,
+   "ci95": [
+    0.022792022792022793,
+    0.06552706552706553
+   ],
+   "n": 346
+  },
+  "anyones_window": {
+   "value": 0.24277456647398843,
+   "ci95": [
+    0.19648093841642228,
+    0.2885728862973761
+   ],
+   "n": 346
+  },
+  "unanimous_window": {
+   "value": 0.06463878326996197,
+   "ci95": [
+    0.03702686202686203,
+    0.09505703422053231
+   ],
+   "n": 263
+  },
+  "premature": {
+   "value": 0.3699421965317919,
+   "ci95": [
+    0.32141308835673,
+    0.4198294460641399
+   ],
+   "n": 346
+  },
+  "late": {
+   "value": 0.37572254335260113,
+   "ci95": [
+    0.3257757712811553,
+    0.42817907444668
+   ],
+   "n": 346
+  },
+  "between_windows": {
+   "value": 0.011560693641618497,
+   "ci95": [
+    0.0028407078933814062,
+    0.02318840579710145
+   ],
+   "n": 346
+  },
+  "timing_drift_mean": {
+   "value": 1.5028901734104045,
+   "ci95": [
+    -1.5468423587871412,
+    4.528642857142857
+   ],
+   "n": 346
+  },
+  "timing_drift_mean_when_before_ideal": {
+   "value": -20.90625,
+   "ci95": [
+    -24.065368650337003,
+    -17.91351183194837
+   ],
+   "n": 160
+  },
+  "timing_drift_mean_when_premature": {
+   "value": -24.09375,
+   "ci95": [
+    -27.69736656062213,
+    -20.708827375762866
+   ],
+   "n": 128
+  },
+  "relative_position_mean": {
+   "value": 0.5003044232125384,
+   "ci95": [
+    0.467711471611835,
+    0.5319199060830434
+   ],
+   "n": 346
+  },
+  "window_span": {
+   "value": 0.2543352601156069,
+   "ci95": [
+    0.2053532720891825,
+    0.30206823185429477
+   ],
+   "n": 346
+  },
+  "shared_window_of_placers": {
+   "value": 0.06418918918918919,
+   "ci95": [
+    0.03819444444444445,
+    0.09302325581395349
+   ],
+   "n": 296
+  }
+ },
+ "all_messages": {
+  "posted": {
+   "value": 0.9010416666666666,
+   "ci95": [
+    0.8723958333333334,
+    0.9322916666666666
+   ],
+   "n": 384
+  },
+  "never_posted": {
+   "value": 0.09895833333333333,
+   "ci95": [
+    0.06770833333333333,
+    0.12760416666666666
+   ],
+   "n": 384
+  },
+  "anyones_ideal_turn": {
+   "value": 0.0390625,
+   "ci95": [
+    0.020833333333333332,
+    0.059895833333333336
+   ],
+   "n": 384
+  },
+  "anyones_window": {
+   "value": 0.21875,
+   "ci95": [
+    0.17708333333333334,
+    0.260481770833333
+   ],
+   "n": 384
+  },
+  "unanimous_window": {
+   "value": 0.057432432432432436,
+   "ci95": [
+    0.033109850720171356,
+    0.08475130165060371
+   ],
+   "n": 296
+  },
+  "premature": {
+   "value": 0.3333333333333333,
+   "ci95": [
+    0.2890625,
+    0.3802083333333333
+   ],
+   "n": 384
+  },
+  "late": {
+   "value": 0.3385416666666667,
+   "ci95": [
+    0.2942708333333333,
+    0.3880208333333333
+   ],
+   "n": 384
+  },
+  "between_windows": {
+   "value": 0.010416666666666666,
+   "ci95": [
+    0.0026041666666666665,
+    0.020833333333333332
+   ],
+   "n": 384
+  },
+  "endorsement_ideal_mean": {
+   "value": 0.022135416666666668,
+   "ci95": [
+    0.010850694444444446,
+    0.033865017361111055
+   ],
+   "n": 384
+  },
+  "endorsement_window_mean": {
+   "value": 0.12413194444444443,
+   "ci95": [
+    0.09765082465277776,
+    0.15147569444444445
+   ],
+   "n": 384
+  },
+  "endorsement_ideal_all": {
+   "value": 0.005208333333333333,
+   "ci95": [
+    0.0,
+    0.013020833333333334
+   ],
+   "n": 384
+  },
+  "endorsement_window_all": {
+   "value": 0.044270833333333336,
+   "ci95": [
+    0.026041666666666668,
+    0.06510416666666667
+   ],
+   "n": 384
+  }
+ },
+ "paper_model_rows": {
+  "anyones_ideal_turn": {
+   "value": 0.0390625,
+   "ci95": [
+    0.020833333333333332,
+    0.059895833333333336
+   ],
+   "n": 384
+  },
+  "anyones_window": {
+   "value": 0.21875,
+   "ci95": [
+    0.17708333333333334,
+    0.260481770833333
+   ],
+   "n": 384
+  },
+  "unanimous_window": {
+   "value": 0.057432432432432436,
+   "ci95": [
+    0.033109850720171356,
+    0.08475130165060371
+   ],
+   "n": 296
+  },
+  "premature": {
+   "value": 0.3333333333333333,
+   "ci95": [
+    0.2890625,
+    0.3802083333333333
+   ],
+   "n": 384
+  },
+  "late": {
+   "value": 0.3385416666666667,
+   "ci95": [
+    0.2942708333333333,
+    0.3880208333333333
+   ],
+   "n": 384
+  },
+  "between_windows": {
+   "value": 0.010416666666666666,
+   "ci95": [
+    0.0026041666666666665,
+    0.020833333333333332
+   ],
+   "n": 384
+  },
+  "declined_agreed": {
+   "value": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 384
+  },
+  "missed_entirely": {
+   "value": 0.09895833333333333,
+   "ci95": [
+    0.06770833333333333,
+    0.12760416666666666
+   ],
+   "n": 384
+  }
+ },
+ "meaning": {
+  "posted_only.anyones_ideal_turn": "The turn is some annotator's ideal turn.",
+  "posted_only.anyones_window": "The turn is inside some annotator's acceptable window.",
+  "posted_only.unanimous_window": "The turn is inside every annotator's window. Only on messages that have such a window (296 of 384).",
+  "posted_only.premature": "The turn is before any annotator's window opened.",
+  "posted_only.late": "The turn is after every annotator's window closed.",
+  "posted_only.between_windows": "The turn is in a gap: after the first window opened, before the last closed, inside none.",
+  "posted_only.timing_drift_mean": "Mean signed turns from the nearest ideal turn (+ late, - early).",
+  "posted_only.timing_drift_mean_when_before_ideal": "Mean drift over predictions that came before their nearest ideal turn.",
+  "posted_only.timing_drift_mean_when_premature": "Mean drift over premature predictions.",
+  "posted_only.relative_position_mean": "Mean of (turn - 1) / (n_turns - 1): 0 is the first turn of the chat, 1 the last.",
+  "posted_only.window_span": "Human-baseline variant of anyones_window: from the earliest window start to the latest window end, gaps included.",
+  "posted_only.shared_window_of_placers": "Human-baseline variant of unanimous_window: do-not-surface votes are ignored (329 of 384 messages).",
+  "all_messages.posted": "The model posted at some turn.",
+  "all_messages.never_posted": "The model never posted.",
+  "all_messages.anyones_ideal_turn": "As in posted_only, with never posting counted as a miss.",
+  "all_messages.anyones_window": "As in posted_only, with never posting counted as a miss.",
+  "all_messages.unanimous_window": "As in posted_only, with never posting counted as a miss.",
+  "all_messages.premature": "Share of all predictions that posted before any window opened.",
+  "all_messages.late": "Share of all predictions that posted after every window closed.",
+  "all_messages.between_windows": "Share of all predictions that posted in a gap between windows.",
+  "all_messages.endorsement_ideal_mean": "Mean share of annotators whose ideal turn is the predicted turn; a do-not-surface annotator endorses only never posting.",
+  "all_messages.endorsement_window_mean": "Mean share of annotators whose window holds the predicted turn; a do-not-surface annotator endorses only never posting.",
+  "all_messages.endorsement_ideal_all": "Every annotator endorses the output on the ideal-turn criterion.",
+  "all_messages.endorsement_window_all": "Every annotator endorses the output on the window criterion.",
+  "paper_model_rows.anyones_ideal_turn": "Table 3 model-row convention: the turn is some annotator's ideal turn, or the model never posted and some annotator marked do-not-surface.",
+  "paper_model_rows.anyones_window": "Table 3 model-row convention: the turn is inside some annotator's window, or the model never posted and some annotator marked do-not-surface.",
+  "paper_model_rows.unanimous_window": "Same as all_messages.unanimous_window: these messages have no do-not-surface vote, so never posting is a miss.",
+  "paper_model_rows.premature": "Same as all_messages.premature: share of all predictions posted before any window opened (the paper's 46.4%).",
+  "paper_model_rows.late": "Same as all_messages.late: share of all predictions posted after every window closed (the paper's 1.0%).",
+  "paper_model_rows.between_windows": "Share of all predictions posted in a gap between windows.",
+  "paper_model_rows.declined_agreed": "Never posted, and at least one annotator marked the message do-not-surface.",
+  "paper_model_rows.missed_entirely": "Never posted, and no annotator marked the message do-not-surface."
+ }
+}

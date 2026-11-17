@@ -1,0 +1,10 @@
+{
+ "chats": 35,
+ "messages": 384,
+ "messages_per_chat_median": 11,
+ "ceiling_ideal_turn_pct": 23.4,
+ "ceiling_in_window_pct": 49.0,
+ "ceiling_ideal_turn_paper_rows_pct": 25.3,
+ "ceiling_in_window_paper_rows_pct": 49.0,
+ "median_spread_of_ideal_turns_within_chat_as_share_of_length": 0.76
+}

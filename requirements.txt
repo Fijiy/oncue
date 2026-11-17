@@ -1,0 +1,10 @@
+# GPU training and model evaluation dependencies (Python 3.12, CUDA 12.8+)
+# Note: CPU verification of saved logits, scorer checks, and figure generation
+# uses only the Python 3 standard library (plus tectonic for PDF compilation).
+torch==2.11.0
+transformers==5.23.0
+peft==0.21.3
+accelerate==1.15.0
+datasets==5.2.0
+bitsandbytes==0.50.2
+fla-core==0.6.0

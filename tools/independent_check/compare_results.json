@@ -1,0 +1,1328 @@
+{
+ "sets": {
+  "turn_1": {
+   "predictions": 384,
+   "per_prediction_differences": 0,
+   "first_per_prediction_differences": [],
+   "aggregate_differences": [],
+   "aggregates": {
+    "posted_only.anyones_ideal_turn": {
+     "pitch_score": 1.0416666666666665,
+     "independent": 1.0416666666666667
+    },
+    "posted_only.anyones_window": {
+     "pitch_score": 4.166666666666666,
+     "independent": 4.166666666666667
+    },
+    "posted_only.unanimous_window": {
+     "pitch_score": 0.33783783783783783,
+     "independent": 0.33783783783783783
+    },
+    "posted_only.shared_window_of_placers": {
+     "pitch_score": 1.21580547112462,
+     "independent": 1.21580547112462
+    },
+    "posted_only.premature": {
+     "pitch_score": 95.83333333333334,
+     "independent": 95.83333333333333
+    },
+    "posted_only.late": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.window_span": {
+     "pitch_score": 4.166666666666666,
+     "independent": 4.166666666666667
+    },
+    "posted_only.timing_drift_mean": {
+     "pitch_score": -28.705729166666668,
+     "independent": -28.705729166666668
+    },
+    "posted_only.timing_drift_mean_when_before_ideal": {
+     "pitch_score": -29.007894736842104,
+     "independent": -29.007894736842104
+    },
+    "posted_only.timing_drift_mean_when_premature": {
+     "pitch_score": -29.755434782608695,
+     "independent": -29.755434782608695
+    },
+    "posted_only.relative_position_mean": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.anyones_ideal_turn": {
+     "pitch_score": 1.0416666666666665,
+     "independent": 1.0416666666666667
+    },
+    "all_messages.anyones_window": {
+     "pitch_score": 4.166666666666666,
+     "independent": 4.166666666666667
+    },
+    "all_messages.unanimous_window": {
+     "pitch_score": 0.33783783783783783,
+     "independent": 0.33783783783783783
+    },
+    "all_messages.premature": {
+     "pitch_score": 95.83333333333334,
+     "independent": 95.83333333333333
+    },
+    "all_messages.late": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.never_posted": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.anyones_ideal_turn": {
+     "pitch_score": 1.0416666666666665,
+     "independent": 1.0416666666666667
+    },
+    "paper_model_rows.anyones_window": {
+     "pitch_score": 4.166666666666666,
+     "independent": 4.166666666666667
+    },
+    "paper_model_rows.unanimous_window": {
+     "pitch_score": 0.33783783783783783,
+     "independent": 0.33783783783783783
+    },
+    "paper_model_rows.premature": {
+     "pitch_score": 95.83333333333334,
+     "independent": 95.83333333333333
+    },
+    "paper_model_rows.late": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.declined_agreed": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.missed_entirely": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "all_messages.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "posted_only.shared_window_of_placers.n": {
+     "pitch_score": 329,
+     "independent": 329
+    }
+   }
+  },
+  "consensus_best_turn": {
+   "predictions": 384,
+   "per_prediction_differences": 0,
+   "first_per_prediction_differences": [],
+   "aggregate_differences": [],
+   "aggregates": {
+    "posted_only.anyones_ideal_turn": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "posted_only.anyones_window": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "posted_only.unanimous_window": {
+     "pitch_score": 89.52702702702703,
+     "independent": 89.52702702702703
+    },
+    "posted_only.shared_window_of_placers": {
+     "pitch_score": 89.05775075987842,
+     "independent": 89.05775075987842
+    },
+    "posted_only.premature": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.late": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.window_span": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "posted_only.timing_drift_mean": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.timing_drift_mean_when_before_ideal": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.timing_drift_mean_when_premature": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.relative_position_mean": {
+     "pitch_score": 0.4894572900820106,
+     "independent": 0.4894572900820109
+    },
+    "all_messages.anyones_ideal_turn": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "all_messages.anyones_window": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "all_messages.unanimous_window": {
+     "pitch_score": 89.52702702702703,
+     "independent": 89.52702702702703
+    },
+    "all_messages.premature": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.late": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.never_posted": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.anyones_ideal_turn": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "paper_model_rows.anyones_window": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "paper_model_rows.unanimous_window": {
+     "pitch_score": 89.52702702702703,
+     "independent": 89.52702702702703
+    },
+    "paper_model_rows.premature": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.late": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.declined_agreed": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.missed_entirely": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "all_messages.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "posted_only.shared_window_of_placers.n": {
+     "pitch_score": 329,
+     "independent": 329
+    }
+   }
+  },
+  "last_turn": {
+   "predictions": 384,
+   "per_prediction_differences": 0,
+   "first_per_prediction_differences": [],
+   "aggregate_differences": [],
+   "aggregates": {
+    "posted_only.anyones_ideal_turn": {
+     "pitch_score": 1.8229166666666667,
+     "independent": 1.8229166666666667
+    },
+    "posted_only.anyones_window": {
+     "pitch_score": 8.333333333333332,
+     "independent": 8.333333333333334
+    },
+    "posted_only.unanimous_window": {
+     "pitch_score": 2.027027027027027,
+     "independent": 2.027027027027027
+    },
+    "posted_only.shared_window_of_placers": {
+     "pitch_score": 1.82370820668693,
+     "independent": 1.8237082066869301
+    },
+    "posted_only.premature": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.late": {
+     "pitch_score": 91.66666666666666,
+     "independent": 91.66666666666667
+    },
+    "posted_only.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.window_span": {
+     "pitch_score": 8.333333333333332,
+     "independent": 8.333333333333334
+    },
+    "posted_only.timing_drift_mean": {
+     "pitch_score": 30.78125,
+     "independent": 30.78125
+    },
+    "posted_only.timing_drift_mean_when_before_ideal": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.timing_drift_mean_when_premature": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.relative_position_mean": {
+     "pitch_score": 1.0,
+     "independent": 1.0
+    },
+    "all_messages.anyones_ideal_turn": {
+     "pitch_score": 1.8229166666666667,
+     "independent": 1.8229166666666667
+    },
+    "all_messages.anyones_window": {
+     "pitch_score": 8.333333333333332,
+     "independent": 8.333333333333334
+    },
+    "all_messages.unanimous_window": {
+     "pitch_score": 2.027027027027027,
+     "independent": 2.027027027027027
+    },
+    "all_messages.premature": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.late": {
+     "pitch_score": 91.66666666666666,
+     "independent": 91.66666666666667
+    },
+    "all_messages.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.never_posted": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.anyones_ideal_turn": {
+     "pitch_score": 1.8229166666666667,
+     "independent": 1.8229166666666667
+    },
+    "paper_model_rows.anyones_window": {
+     "pitch_score": 8.333333333333332,
+     "independent": 8.333333333333334
+    },
+    "paper_model_rows.unanimous_window": {
+     "pitch_score": 2.027027027027027,
+     "independent": 2.027027027027027
+    },
+    "paper_model_rows.premature": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.late": {
+     "pitch_score": 91.66666666666666,
+     "independent": 91.66666666666667
+    },
+    "paper_model_rows.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.declined_agreed": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.missed_entirely": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "all_messages.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "posted_only.shared_window_of_placers.n": {
+     "pitch_score": 329,
+     "independent": 329
+    }
+   }
+  },
+  "never_posted": {
+   "predictions": 384,
+   "per_prediction_differences": 0,
+   "first_per_prediction_differences": [],
+   "aggregate_differences": [],
+   "aggregates": {
+    "posted_only.anyones_ideal_turn": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.anyones_window": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.unanimous_window": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.shared_window_of_placers": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.premature": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.late": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.between_windows": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.window_span": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.timing_drift_mean": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.timing_drift_mean_when_before_ideal": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.timing_drift_mean_when_premature": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.relative_position_mean": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "all_messages.anyones_ideal_turn": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.anyones_window": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.unanimous_window": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.premature": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.late": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.never_posted": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "paper_model_rows.anyones_ideal_turn": {
+     "pitch_score": 9.635416666666668,
+     "independent": 9.635416666666666
+    },
+    "paper_model_rows.anyones_window": {
+     "pitch_score": 9.635416666666668,
+     "independent": 9.635416666666666
+    },
+    "paper_model_rows.unanimous_window": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.premature": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.late": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.declined_agreed": {
+     "pitch_score": 9.635416666666668,
+     "independent": 9.635416666666666
+    },
+    "paper_model_rows.missed_entirely": {
+     "pitch_score": 90.36458333333334,
+     "independent": 90.36458333333333
+    },
+    "posted_only.unanimous_window.n": {
+     "pitch_score": 0,
+     "independent": 0
+    },
+    "all_messages.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "posted_only.shared_window_of_placers.n": {
+     "pitch_score": 0,
+     "independent": 0
+    }
+   }
+  },
+  "seeded_random_turn": {
+   "predictions": 384,
+   "per_prediction_differences": 0,
+   "first_per_prediction_differences": [],
+   "aggregate_differences": [],
+   "aggregates": {
+    "posted_only.anyones_ideal_turn": {
+     "pitch_score": 2.34375,
+     "independent": 2.34375
+    },
+    "posted_only.anyones_window": {
+     "pitch_score": 21.09375,
+     "independent": 21.09375
+    },
+    "posted_only.unanimous_window": {
+     "pitch_score": 7.4324324324324325,
+     "independent": 7.4324324324324325
+    },
+    "posted_only.shared_window_of_placers": {
+     "pitch_score": 7.29483282674772,
+     "independent": 7.2948328267477205
+    },
+    "posted_only.premature": {
+     "pitch_score": 38.02083333333333,
+     "independent": 38.020833333333336
+    },
+    "posted_only.late": {
+     "pitch_score": 38.80208333333333,
+     "independent": 38.802083333333336
+    },
+    "posted_only.between_windows": {
+     "pitch_score": 2.083333333333333,
+     "independent": 2.0833333333333335
+    },
+    "posted_only.window_span": {
+     "pitch_score": 23.177083333333336,
+     "independent": 23.177083333333332
+    },
+    "posted_only.timing_drift_mean": {
+     "pitch_score": 0.4296875,
+     "independent": 0.4296875
+    },
+    "posted_only.timing_drift_mean_when_before_ideal": {
+     "pitch_score": -20.15846994535519,
+     "independent": -20.15846994535519
+    },
+    "posted_only.timing_drift_mean_when_premature": {
+     "pitch_score": -23.383561643835616,
+     "independent": -23.383561643835616
+    },
+    "posted_only.relative_position_mean": {
+     "pitch_score": 0.5041195646733407,
+     "independent": 0.5041195646733407
+    },
+    "all_messages.anyones_ideal_turn": {
+     "pitch_score": 2.34375,
+     "independent": 2.34375
+    },
+    "all_messages.anyones_window": {
+     "pitch_score": 21.09375,
+     "independent": 21.09375
+    },
+    "all_messages.unanimous_window": {
+     "pitch_score": 7.4324324324324325,
+     "independent": 7.4324324324324325
+    },
+    "all_messages.premature": {
+     "pitch_score": 38.02083333333333,
+     "independent": 38.020833333333336
+    },
+    "all_messages.late": {
+     "pitch_score": 38.80208333333333,
+     "independent": 38.802083333333336
+    },
+    "all_messages.between_windows": {
+     "pitch_score": 2.083333333333333,
+     "independent": 2.0833333333333335
+    },
+    "all_messages.never_posted": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.anyones_ideal_turn": {
+     "pitch_score": 2.34375,
+     "independent": 2.34375
+    },
+    "paper_model_rows.anyones_window": {
+     "pitch_score": 21.09375,
+     "independent": 21.09375
+    },
+    "paper_model_rows.unanimous_window": {
+     "pitch_score": 7.4324324324324325,
+     "independent": 7.4324324324324325
+    },
+    "paper_model_rows.premature": {
+     "pitch_score": 38.02083333333333,
+     "independent": 38.020833333333336
+    },
+    "paper_model_rows.late": {
+     "pitch_score": 38.80208333333333,
+     "independent": 38.802083333333336
+    },
+    "paper_model_rows.between_windows": {
+     "pitch_score": 2.083333333333333,
+     "independent": 2.0833333333333335
+    },
+    "paper_model_rows.declined_agreed": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.missed_entirely": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "all_messages.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "posted_only.shared_window_of_placers.n": {
+     "pitch_score": 329,
+     "independent": 329
+    }
+   }
+  },
+  "seeded_random_turn_one_in_five_never": {
+   "predictions": 384,
+   "per_prediction_differences": 0,
+   "first_per_prediction_differences": [],
+   "aggregate_differences": [],
+   "aggregates": {
+    "posted_only.anyones_ideal_turn": {
+     "pitch_score": 3.5830618892508146,
+     "independent": 3.583061889250814
+    },
+    "posted_only.anyones_window": {
+     "pitch_score": 29.31596091205212,
+     "independent": 29.315960912052116
+    },
+    "posted_only.unanimous_window": {
+     "pitch_score": 8.225108225108226,
+     "independent": 8.225108225108226
+    },
+    "posted_only.shared_window_of_placers": {
+     "pitch_score": 7.307692307692308,
+     "independent": 7.3076923076923075
+    },
+    "posted_only.premature": {
+     "pitch_score": 36.48208469055375,
+     "independent": 36.48208469055375
+    },
+    "posted_only.late": {
+     "pitch_score": 32.89902280130293,
+     "independent": 32.899022801302934
+    },
+    "posted_only.between_windows": {
+     "pitch_score": 1.3029315960912053,
+     "independent": 1.3029315960912051
+    },
+    "posted_only.window_span": {
+     "pitch_score": 30.618892508143325,
+     "independent": 30.618892508143322
+    },
+    "posted_only.timing_drift_mean": {
+     "pitch_score": 0.28338762214983715,
+     "independent": 0.28338762214983715
+    },
+    "posted_only.timing_drift_mean_when_before_ideal": {
+     "pitch_score": -17.54248366013072,
+     "independent": -17.54248366013072
+    },
+    "posted_only.timing_drift_mean_when_premature": {
+     "pitch_score": -22.241071428571427,
+     "independent": -22.241071428571427
+    },
+    "posted_only.relative_position_mean": {
+     "pitch_score": 0.5039227987468271,
+     "independent": 0.5039227987468273
+    },
+    "all_messages.anyones_ideal_turn": {
+     "pitch_score": 2.864583333333333,
+     "independent": 2.8645833333333335
+    },
+    "all_messages.anyones_window": {
+     "pitch_score": 23.4375,
+     "independent": 23.4375
+    },
+    "all_messages.unanimous_window": {
+     "pitch_score": 6.418918918918918,
+     "independent": 6.418918918918919
+    },
+    "all_messages.premature": {
+     "pitch_score": 29.166666666666668,
+     "independent": 29.166666666666668
+    },
+    "all_messages.late": {
+     "pitch_score": 26.302083333333332,
+     "independent": 26.302083333333332
+    },
+    "all_messages.between_windows": {
+     "pitch_score": 1.0416666666666665,
+     "independent": 1.0416666666666667
+    },
+    "all_messages.never_posted": {
+     "pitch_score": 20.052083333333336,
+     "independent": 20.052083333333332
+    },
+    "paper_model_rows.anyones_ideal_turn": {
+     "pitch_score": 3.90625,
+     "independent": 3.90625
+    },
+    "paper_model_rows.anyones_window": {
+     "pitch_score": 24.479166666666664,
+     "independent": 24.479166666666668
+    },
+    "paper_model_rows.unanimous_window": {
+     "pitch_score": 6.418918918918918,
+     "independent": 6.418918918918919
+    },
+    "paper_model_rows.premature": {
+     "pitch_score": 29.166666666666668,
+     "independent": 29.166666666666668
+    },
+    "paper_model_rows.late": {
+     "pitch_score": 26.302083333333332,
+     "independent": 26.302083333333332
+    },
+    "paper_model_rows.between_windows": {
+     "pitch_score": 1.0416666666666665,
+     "independent": 1.0416666666666667
+    },
+    "paper_model_rows.declined_agreed": {
+     "pitch_score": 1.0416666666666665,
+     "independent": 1.0416666666666667
+    },
+    "paper_model_rows.missed_entirely": {
+     "pitch_score": 19.010416666666664,
+     "independent": 19.010416666666668
+    },
+    "posted_only.unanimous_window.n": {
+     "pitch_score": 231,
+     "independent": 231
+    },
+    "all_messages.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "posted_only.shared_window_of_placers.n": {
+     "pitch_score": 260,
+     "independent": 260
+    }
+   }
+  },
+  "consensus_turn_but_never_on_messages_with_a_dns_vote": {
+   "predictions": 384,
+   "per_prediction_differences": 0,
+   "first_per_prediction_differences": [],
+   "aggregate_differences": [],
+   "aggregates": {
+    "posted_only.anyones_ideal_turn": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "posted_only.anyones_window": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "posted_only.unanimous_window": {
+     "pitch_score": 89.52702702702703,
+     "independent": 89.52702702702703
+    },
+    "posted_only.shared_window_of_placers": {
+     "pitch_score": 89.52702702702703,
+     "independent": 89.52702702702703
+    },
+    "posted_only.premature": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.late": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.window_span": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "posted_only.timing_drift_mean": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.timing_drift_mean_when_before_ideal": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.timing_drift_mean_when_premature": {
+     "pitch_score": null,
+     "independent": null
+    },
+    "posted_only.relative_position_mean": {
+     "pitch_score": 0.4961369818742815,
+     "independent": 0.4961369818742817
+    },
+    "all_messages.anyones_ideal_turn": {
+     "pitch_score": 90.36458333333334,
+     "independent": 90.36458333333333
+    },
+    "all_messages.anyones_window": {
+     "pitch_score": 90.36458333333334,
+     "independent": 90.36458333333333
+    },
+    "all_messages.unanimous_window": {
+     "pitch_score": 89.52702702702703,
+     "independent": 89.52702702702703
+    },
+    "all_messages.premature": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.late": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "all_messages.never_posted": {
+     "pitch_score": 9.635416666666668,
+     "independent": 9.635416666666666
+    },
+    "paper_model_rows.anyones_ideal_turn": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "paper_model_rows.anyones_window": {
+     "pitch_score": 100.0,
+     "independent": 100.0
+    },
+    "paper_model_rows.unanimous_window": {
+     "pitch_score": 89.52702702702703,
+     "independent": 89.52702702702703
+    },
+    "paper_model_rows.premature": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.late": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.between_windows": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.declined_agreed": {
+     "pitch_score": 9.635416666666668,
+     "independent": 9.635416666666666
+    },
+    "paper_model_rows.missed_entirely": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "all_messages.unanimous_window.n": {
+     "pitch_score": 296,
+     "independent": 296
+    },
+    "posted_only.shared_window_of_placers.n": {
+     "pitch_score": 296,
+     "independent": 296
+    }
+   }
+  },
+  "human_rows": {
+   "predictions": 330,
+   "per_prediction_differences": 0,
+   "first_per_prediction_differences": [],
+   "aggregate_differences": [],
+   "aggregates": {
+    "posted_only.anyones_ideal_turn": {
+     "pitch_score": 23.666666666666668,
+     "independent": 23.666666666666668
+    },
+    "posted_only.anyones_window": {
+     "pitch_score": 53.0,
+     "independent": 53.0
+    },
+    "posted_only.unanimous_window": {
+     "pitch_score": 32.780082987551864,
+     "independent": 32.780082987551864
+    },
+    "posted_only.shared_window_of_placers": {
+     "pitch_score": 33.20610687022901,
+     "independent": 33.20610687022901
+    },
+    "posted_only.premature": {
+     "pitch_score": 39.666666666666664,
+     "independent": 39.666666666666664
+    },
+    "posted_only.late": {
+     "pitch_score": 6.666666666666667,
+     "independent": 6.666666666666667
+    },
+    "posted_only.between_windows": {
+     "pitch_score": 0.6666666666666667,
+     "independent": 0.6666666666666666
+    },
+    "posted_only.window_span": {
+     "pitch_score": 53.666666666666664,
+     "independent": 53.666666666666664
+    },
+    "posted_only.timing_drift_mean": {
+     "pitch_score": -8.686666666666667,
+     "independent": -8.686666666666667
+    },
+    "posted_only.timing_drift_mean_when_before_ideal": {
+     "pitch_score": -16.738888888888887,
+     "independent": -16.738888888888887
+    },
+    "posted_only.timing_drift_mean_when_premature": {
+     "pitch_score": -23.403361344537814,
+     "independent": -23.403361344537814
+    },
+    "posted_only.relative_position_mean": {
+     "pitch_score": 0.33829797903693776,
+     "independent": 0.33829797903693826
+    },
+    "all_messages.anyones_ideal_turn": {
+     "pitch_score": 21.515151515151516,
+     "independent": 21.515151515151516
+    },
+    "all_messages.anyones_window": {
+     "pitch_score": 48.18181818181818,
+     "independent": 48.18181818181818
+    },
+    "all_messages.unanimous_window": {
+     "pitch_score": 29.47761194029851,
+     "independent": 29.47761194029851
+    },
+    "all_messages.premature": {
+     "pitch_score": 36.06060606060606,
+     "independent": 36.06060606060606
+    },
+    "all_messages.late": {
+     "pitch_score": 6.0606060606060606,
+     "independent": 6.0606060606060606
+    },
+    "all_messages.between_windows": {
+     "pitch_score": 0.6060606060606061,
+     "independent": 0.6060606060606061
+    },
+    "all_messages.never_posted": {
+     "pitch_score": 9.090909090909092,
+     "independent": 9.090909090909092
+    },
+    "paper_model_rows.anyones_ideal_turn": {
+     "pitch_score": 21.515151515151516,
+     "independent": 21.515151515151516
+    },
+    "paper_model_rows.anyones_window": {
+     "pitch_score": 48.18181818181818,
+     "independent": 48.18181818181818
+    },
+    "paper_model_rows.unanimous_window": {
+     "pitch_score": 29.47761194029851,
+     "independent": 29.47761194029851
+    },
+    "paper_model_rows.premature": {
+     "pitch_score": 36.06060606060606,
+     "independent": 36.06060606060606
+    },
+    "paper_model_rows.late": {
+     "pitch_score": 6.0606060606060606,
+     "independent": 6.0606060606060606
+    },
+    "paper_model_rows.between_windows": {
+     "pitch_score": 0.6060606060606061,
+     "independent": 0.6060606060606061
+    },
+    "paper_model_rows.declined_agreed": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.missed_entirely": {
+     "pitch_score": 9.090909090909092,
+     "independent": 9.090909090909092
+    },
+    "posted_only.unanimous_window.n": {
+     "pitch_score": 241,
+     "independent": 241
+    },
+    "all_messages.unanimous_window.n": {
+     "pitch_score": 268,
+     "independent": 268
+    },
+    "posted_only.shared_window_of_placers.n": {
+     "pitch_score": 262,
+     "independent": 262
+    }
+   }
+  },
+  "every_turn_of_every_message": {
+   "predictions": 25729,
+   "per_prediction_differences": 0,
+   "first_per_prediction_differences": [],
+   "aggregate_differences": [],
+   "aggregates": {
+    "posted_only.anyones_ideal_turn": {
+     "pitch_score": 2.829492012903727,
+     "independent": 2.829492012903727
+    },
+    "posted_only.anyones_window": {
+     "pitch_score": 22.472696179408448,
+     "independent": 22.472696179408448
+    },
+    "posted_only.unanimous_window": {
+     "pitch_score": 5.963420257185307,
+     "independent": 5.963420257185307
+    },
+    "posted_only.shared_window_of_placers": {
+     "pitch_score": 5.965781179648807,
+     "independent": 5.965781179648807
+    },
+    "posted_only.premature": {
+     "pitch_score": 36.78339616774846,
+     "independent": 36.78339616774846
+    },
+    "posted_only.late": {
+     "pitch_score": 38.36526876287458,
+     "independent": 38.36526876287458
+    },
+    "posted_only.between_windows": {
+     "pitch_score": 2.378638889968518,
+     "independent": 2.378638889968518
+    },
+    "posted_only.window_span": {
+     "pitch_score": 24.85133506937697,
+     "independent": 24.85133506937697
+    },
+    "posted_only.timing_drift_mean": {
+     "pitch_score": 1.3924365501962765,
+     "independent": 1.3924365501962765
+    },
+    "posted_only.timing_drift_mean_when_before_ideal": {
+     "pitch_score": -25.8484999584476,
+     "independent": -25.8484999584476
+    },
+    "posted_only.timing_drift_mean_when_premature": {
+     "pitch_score": -30.63070583262891,
+     "independent": -30.63070583262891
+    },
+    "posted_only.relative_position_mean": {
+     "pitch_score": 0.5000000000000003,
+     "independent": 0.5
+    },
+    "all_messages.anyones_ideal_turn": {
+     "pitch_score": 2.829492012903727,
+     "independent": 2.829492012903727
+    },
+    "all_messages.anyones_window": {
+     "pitch_score": 22.472696179408448,
+     "independent": 22.472696179408448
+    },
+    "all_messages.unanimous_window": {
+     "pitch_score": 5.963420257185307,
+     "independent": 5.963420257185307
+    },
+    "all_messages.premature": {
+     "pitch_score": 36.78339616774846,
+     "independent": 36.78339616774846
+    },
+    "all_messages.late": {
+     "pitch_score": 38.36526876287458,
+     "independent": 38.36526876287458
+    },
+    "all_messages.between_windows": {
+     "pitch_score": 2.378638889968518,
+     "independent": 2.378638889968518
+    },
+    "all_messages.never_posted": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.anyones_ideal_turn": {
+     "pitch_score": 2.829492012903727,
+     "independent": 2.829492012903727
+    },
+    "paper_model_rows.anyones_window": {
+     "pitch_score": 22.472696179408448,
+     "independent": 22.472696179408448
+    },
+    "paper_model_rows.unanimous_window": {
+     "pitch_score": 5.963420257185307,
+     "independent": 5.963420257185307
+    },
+    "paper_model_rows.premature": {
+     "pitch_score": 36.78339616774846,
+     "independent": 36.78339616774846
+    },
+    "paper_model_rows.late": {
+     "pitch_score": 38.36526876287458,
+     "independent": 38.36526876287458
+    },
+    "paper_model_rows.between_windows": {
+     "pitch_score": 2.378638889968518,
+     "independent": 2.378638889968518
+    },
+    "paper_model_rows.declined_agreed": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "paper_model_rows.missed_entirely": {
+     "pitch_score": 0.0,
+     "independent": 0.0
+    },
+    "posted_only.unanimous_window.n": {
+     "pitch_score": 19519,
+     "independent": 19519
+    },
+    "all_messages.unanimous_window.n": {
+     "pitch_score": 19519,
+     "independent": 19519
+    },
+    "posted_only.shared_window_of_placers.n": {
+     "pitch_score": 22210,
+     "independent": 22210
+    }
+   }
+  }
+ },
+ "probes": {
+  "off_by_one_human_ideal_pct": {
+   "-1": 7.394366197183099,
+   "0": 23.666666666666668,
+   "1": 10.847457627118644
+  },
+  "off_by_one_human_premature_pct": {
+   "strict_less_than_first_open (paper)": 39.666666666666664,
+   "less_or_equal_first_open": 52.333333333333336
+  },
+  "random_ideal_pct_by_turn_range": {
+   "1..n (paper 3.7)": 3.678421518737266,
+   "0..n": 3.5900303983093305,
+   "0..n-1": 3.624532655043879
+  },
+  "random_window_pct_by_window_ends": {
+   "closed [s,e] (paper 25.5)": 25.512377544151633,
+   "end exclusive [s,e)": 23.322891341708072,
+   "start exclusive (s,e]": 23.322891341708072,
+   "open (s,e)": 21.138939158725695
+  },
+  "window_edges_scored_outside_by_pitch_score": 0,
+  "human_ideal_pct": {
+   "pooled over the 300 placements (paper 23.7)": 23.666666666666668,
+   "mean of per-message means": 26.014109347442684,
+   "pitch_score posted_only": 23.666666666666668
+  },
+  "dns": {
+   "dns_judgments": 44,
+   "messages_with_a_dns_vote": 37,
+   "of_those_scored_by_pitch_score_on_unanimous_window": 0,
+   "dns_annotator_adds_to_B_or_W_in_pitch_score": 0
+  },
+  "human_endorsement_table6 (paper 40.6/28.6, 76.1/63.2)": {
+   "dns_annotators_in_denominator": {
+    "ideal": {
+     "mean_pct": 40.56033110474371,
+     "all_pct": 28.557784145176697,
+     "n": 1047
+    },
+    "window": {
+     "mean_pct": 76.10633556192296,
+     "all_pct": 63.22827125119389,
+     "n": 1047
+    }
+   },
+   "placers_only_denominator": {
+    "ideal": {
+     "mean_pct": 41.88363870138219,
+     "all_pct": 30.37608486017358,
+     "n": 1037
+    },
+    "window": {
+     "mean_pct": 78.84924461587914,
+     "all_pct": 68.2738669238187,
+     "n": 1037
+    }
+   }
+  },
+  "endorsement_differences_every_turn_and_null": 0,
+  "unanimous_subset_sizes": {
+   "no DNS vote and windows share a turn (paper: 296)": 296,
+   "... scholar (paper: 160)": 160,
+   "... trip (paper: 136)": 136,
+   "placers' windows share a turn, DNS ignored": 329,
+   "placers' windows share a turn and at least 2 placers": 319,
+   "no DNS vote (any windows)": 347,
+   "windows share at least 2 turns, no DNS": 233,
+   "pitch_score": 296,
+   "same message ids as independent": true
+  },
+  "unanimous_ideal_turn_counts (paper: 114 = 58 trip + 56 scholar)": {
+   "no DNS and one distinct ideal turn": 114,
+   "... trip": 58,
+   "... scholar": 56,
+   "one distinct ideal turn, DNS ignored": 131
+  },
+  "bootstrap_intervals_changed_when_rows_duplicated": [],
+  "bootstrap_human_ideal_ci_pct": {
+   "pitch_score (messages)": [
+    18.670474780319747,
+    28.753993610223645
+   ],
+   "independent (messages)": [
+    18.77133105802048,
+    28.771929824561404
+   ],
+   "row-level bootstrap, for contrast": [
+    19.0,
+    28.666666666666668
+   ]
+  },
+  "never_posting_pitch_score": {
+   "all_messages": {
+    "posted": 0.0,
+    "never_posted": 1.0,
+    "anyones_ideal_turn": 0.0,
+    "anyones_window": 0.0,
+    "unanimous_window": 0.0,
+    "premature": 0.0,
+    "late": 0.0,
+    "between_windows": 0.0,
+    "endorsement_ideal_mean": 0.036458333333333336,
+    "endorsement_window_mean": 0.036458333333333336,
+    "endorsement_ideal_all": 0.0,
+    "endorsement_window_all": 0.0
+   },
+   "all_messages_n": {
+    "anyones_ideal_turn": 384,
+    "anyones_window": 384,
+    "unanimous_window": 296
+   },
+   "posted_only": {
+    "anyones_ideal_turn": null,
+    "anyones_window": null,
+    "unanimous_window": null,
+    "premature": null,
+    "late": null,
+    "between_windows": null,
+    "timing_drift_mean": null,
+    "timing_drift_mean_when_before_ideal": null,
+    "timing_drift_mean_when_premature": null,
+    "relative_position_mean": null,
+    "window_span": null,
+    "shared_window_of_placers": null
+   },
+   "paper_model_rows": {
+    "anyones_ideal_turn": 0.09635416666666667,
+    "anyones_window": 0.09635416666666667,
+    "unanimous_window": 0.0,
+    "premature": 0.0,
+    "late": 0.0,
+    "between_windows": 0.0,
+    "declined_agreed": 0.09635416666666667,
+    "missed_entirely": 0.9036458333333334
+   }
+  },
+  "half_never_half_consensus_pitch_score": {
+   "all_messages.anyones_ideal_turn": {
+    "value": 0.5,
+    "ci95": [
+     0.4479166666666667,
+     0.4479166666666667
+    ],
+    "n": 384
+   },
+   "posted_only.anyones_ideal_turn": {
+    "value": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 192
+   },
+   "paper_model_rows.anyones_ideal_turn": {
+    "value": 0.5442708333333334,
+    "ci95": [
+     0.4947916666666667,
+     0.4947916666666667
+    ],
+    "n": 384
+   }
+  },
+  "human_drift (paper -8.69; scholar -4.3, trip -11.8)": {
+   "nearest ideal, tie -> earlier ideal": -8.686666666666667,
+   "nearest ideal, tie -> later ideal": -8.76,
+   "tied placements": 1,
+   "nearest window edge (0 inside)": -7.17,
+   "consensus_best_turn": -9.83
+  }
+ },
+ "total_differences": 0
+}

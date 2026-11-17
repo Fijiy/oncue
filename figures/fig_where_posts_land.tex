@@ -1,0 +1,122 @@
+\documentclass[border=1.5pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{libertine}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\definecolor{idealcol}{HTML}{1B7837}
+\definecolor{wincol}{HTML}{A6DBA0}
+\definecolor{betwcol}{HTML}{BDBDBD}
+\definecolor{premcol}{HTML}{D6604D}
+\definecolor{latecol}{HTML}{B2182B}
+\definecolor{nevercol}{HTML}{4D4D4D}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}
+\begin{axis}[
+  width=5.75cm,
+  height=4.35cm,
+  scale only axis=false,
+  xmin=0, xmax=100,
+  ymin=-0.65, ymax=7.05,
+  xlabel={Share of candidate messages (\%)},
+  xtick={0,20,40,60,80,100},
+  ytick={6.450,5.450,4.000,3.000,2.000,1.000,0.000},
+  yticklabels={{28 PITCH configs, pooled},{Qwen3.5-9B, untuned},{Wrong message},{Message hidden$^\S$},{Per-turn classification},{OnCue (second seed)},{\textbf{OnCue}}},
+  axis lines*=left,
+  axis line style={black!60},
+  xtick style={black!55},
+  ytick style={draw=none},
+  xlabel style={font=\footnotesize, yshift=1pt},
+  xticklabel style={font=\scriptsize},
+  yticklabel style={font=\scriptsize, align=right},
+  clip=false,
+]
+\draw[black!30, densely dashed, line width=0.55pt] (axis cs:0,4.725) -- (axis cs:100,4.725);
+\filldraw[fill=idealcol, draw=white, line width=0.45pt] (axis cs:0.000,6.100) rectangle (axis cs:18.612,6.800);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:9.306,6.450) {19};
+\filldraw[fill=wincol, draw=white, line width=0.45pt] (axis cs:18.612,6.100) rectangle (axis cs:50.074,6.800);
+\node[font=\scriptsize, text=black!88, inner sep=0pt] at (axis cs:34.343,6.450) {31};
+\filldraw[fill=betwcol, draw=white, line width=0.45pt] (axis cs:50.074,6.100) rectangle (axis cs:50.428,6.800);
+\filldraw[fill=premcol, draw=white, line width=0.45pt] (axis cs:50.428,6.100) rectangle (axis cs:96.817,6.800);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:73.623,6.450) {46};
+\filldraw[fill=latecol, draw=white, line width=0.45pt] (axis cs:96.817,6.100) rectangle (axis cs:97.813,6.800);
+\filldraw[fill=nevercol, draw=white, line width=0.45pt] (axis cs:97.813,6.100) rectangle (axis cs:100.000,6.800);
+\filldraw[fill=idealcol, draw=white, line width=0.45pt] (axis cs:0.000,5.100) rectangle (axis cs:11.500,5.800);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:5.750,5.450) {12};
+\filldraw[fill=wincol, draw=white, line width=0.45pt] (axis cs:11.500,5.100) rectangle (axis cs:38.900,5.800);
+\node[font=\scriptsize, text=black!88, inner sep=0pt] at (axis cs:25.200,5.450) {27};
+\filldraw[fill=betwcol, draw=white, line width=0.45pt] (axis cs:38.900,5.100) rectangle (axis cs:39.700,5.800);
+\filldraw[fill=premcol, draw=white, line width=0.45pt] (axis cs:39.700,5.100) rectangle (axis cs:95.700,5.800);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:67.700,5.450) {56};
+\filldraw[fill=latecol, draw=white, line width=0.45pt] (axis cs:95.700,5.100) rectangle (axis cs:98.600,5.800);
+\filldraw[fill=nevercol, draw=white, line width=0.45pt] (axis cs:98.600,5.100) rectangle (axis cs:100.000,5.800);
+\filldraw[fill=wincol, draw=white, line width=0.45pt] (axis cs:0.000,3.650) rectangle (axis cs:0.501,4.350);
+\filldraw[fill=premcol, draw=white, line width=0.45pt] (axis cs:0.501,3.650) rectangle (axis cs:0.701,4.350);
+\filldraw[fill=latecol, draw=white, line width=0.45pt] (axis cs:0.701,3.650) rectangle (axis cs:2.803,4.350);
+\filldraw[fill=nevercol, draw=white, line width=0.45pt] (axis cs:2.803,3.650) rectangle (axis cs:100.000,4.350);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:51.401,4.000) {97};
+\filldraw[fill=idealcol, draw=white, line width=0.45pt] (axis cs:0.000,2.650) rectangle (axis cs:4.895,3.350);
+\node[font=\tiny, text=white, inner sep=0pt] at (axis cs:2.448,3.000) {5};
+\filldraw[fill=wincol, draw=white, line width=0.45pt] (axis cs:4.895,2.650) rectangle (axis cs:26.074,3.350);
+\node[font=\scriptsize, text=black!88, inner sep=0pt] at (axis cs:15.485,3.000) {21};
+\filldraw[fill=betwcol, draw=white, line width=0.45pt] (axis cs:26.074,2.650) rectangle (axis cs:27.972,3.350);
+\filldraw[fill=premcol, draw=white, line width=0.45pt] (axis cs:27.972,2.650) rectangle (axis cs:64.635,3.350);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:46.304,3.000) {37};
+\filldraw[fill=latecol, draw=white, line width=0.45pt] (axis cs:64.635,2.650) rectangle (axis cs:87.812,3.350);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:76.224,3.000) {23};
+\filldraw[fill=nevercol, draw=white, line width=0.45pt] (axis cs:87.812,2.650) rectangle (axis cs:100.000,3.350);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:93.906,3.000) {12};
+\filldraw[fill=idealcol, draw=white, line width=0.45pt] (axis cs:0.000,1.650) rectangle (axis cs:38.800,2.350);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:19.400,2.000) {39};
+\filldraw[fill=wincol, draw=white, line width=0.45pt] (axis cs:38.800,1.650) rectangle (axis cs:70.300,2.350);
+\node[font=\scriptsize, text=black!88, inner sep=0pt] at (axis cs:54.550,2.000) {32};
+\filldraw[fill=betwcol, draw=white, line width=0.45pt] (axis cs:70.300,1.650) rectangle (axis cs:70.800,2.350);
+\filldraw[fill=premcol, draw=white, line width=0.45pt] (axis cs:70.800,1.650) rectangle (axis cs:82.500,2.350);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:76.650,2.000) {12};
+\filldraw[fill=latecol, draw=white, line width=0.45pt] (axis cs:82.500,1.650) rectangle (axis cs:83.700,2.350);
+\filldraw[fill=nevercol, draw=white, line width=0.45pt] (axis cs:83.700,1.650) rectangle (axis cs:100.000,2.350);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:91.850,2.000) {16};
+\filldraw[fill=idealcol, draw=white, line width=0.45pt] (axis cs:0.000,0.650) rectangle (axis cs:44.300,1.350);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:22.150,1.000) {44};
+\filldraw[fill=wincol, draw=white, line width=0.45pt] (axis cs:44.300,0.650) rectangle (axis cs:76.900,1.350);
+\node[font=\scriptsize, text=black!88, inner sep=0pt] at (axis cs:60.600,1.000) {33};
+\filldraw[fill=betwcol, draw=white, line width=0.45pt] (axis cs:76.900,0.650) rectangle (axis cs:77.700,1.350);
+\filldraw[fill=premcol, draw=white, line width=0.45pt] (axis cs:77.700,0.650) rectangle (axis cs:84.400,1.350);
+\node[font=\tiny, text=white, inner sep=0pt] at (axis cs:81.050,1.000) {7};
+\filldraw[fill=latecol, draw=white, line width=0.45pt] (axis cs:84.400,0.650) rectangle (axis cs:86.800,1.350);
+\filldraw[fill=nevercol, draw=white, line width=0.45pt] (axis cs:86.800,0.650) rectangle (axis cs:100.000,1.350);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:93.400,1.000) {13};
+\filldraw[fill=idealcol, draw=white, line width=0.45pt] (axis cs:0.000,-0.350) rectangle (axis cs:48.200,0.350);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:24.100,0.000) {\textbf{48}};
+\filldraw[fill=wincol, draw=white, line width=0.45pt] (axis cs:48.200,-0.350) rectangle (axis cs:79.600,0.350);
+\node[font=\scriptsize, text=black!88, inner sep=0pt] at (axis cs:63.900,0.000) {\textbf{31}};
+\filldraw[fill=betwcol, draw=white, line width=0.45pt] (axis cs:79.600,-0.350) rectangle (axis cs:79.800,0.350);
+\filldraw[fill=premcol, draw=white, line width=0.45pt] (axis cs:79.800,-0.350) rectangle (axis cs:86.400,0.350);
+\node[font=\tiny, text=white, inner sep=0pt] at (axis cs:83.100,0.000) {\textbf{7}};
+\filldraw[fill=latecol, draw=white, line width=0.45pt] (axis cs:86.400,-0.350) rectangle (axis cs:87.600,0.350);
+\filldraw[fill=nevercol, draw=white, line width=0.45pt] (axis cs:87.600,-0.350) rectangle (axis cs:100.000,0.350);
+\node[font=\scriptsize, text=white, inner sep=0pt] at (axis cs:93.800,0.000) {\textbf{12}};
+\end{axis}
+
+% 3x2 compact legend below x-axis matching screenshot layout
+\begin{scope}[shift={(-0.35,-1.18)}]
+  \fill[idealcol] (0.00, 0.24) rectangle (0.28, 0.38);
+  \node[font=\tiny, anchor=west, inner sep=1pt, text=black!88] at (0.33, 0.31) {Ideal turn};
+
+  \fill[wincol] (0.00, 0.00) rectangle (0.28, 0.14);
+  \node[font=\tiny, anchor=west, inner sep=1pt, text=black!88] at (0.33, 0.07) {In window, not ideal};
+
+  \fill[betwcol] (1.95, 0.24) rectangle (2.23, 0.38);
+  \node[font=\tiny, anchor=west, inner sep=1pt, text=black!88] at (2.28, 0.31) {Between windows};
+
+  \fill[premcol] (1.95, 0.00) rectangle (2.23, 0.14);
+  \node[font=\tiny, anchor=west, inner sep=1pt, text=black!88] at (2.28, 0.07) {Premature};
+
+  \fill[latecol] (3.80, 0.24) rectangle (4.08, 0.38);
+  \node[font=\tiny, anchor=west, inner sep=1pt, text=black!88] at (4.13, 0.31) {Late};
+
+  \fill[nevercol] (3.80, 0.00) rectangle (4.08, 0.14);
+  \node[font=\tiny, anchor=west, inner sep=1pt, text=black!88] at (4.13, 0.07) {Never posted};
+\end{scope}
+\end{tikzpicture}
+\end{document}

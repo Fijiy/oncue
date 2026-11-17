@@ -1,0 +1,723 @@
+{
+ "checks": [
+  {
+   "what": "Candidate messages",
+   "published": "384",
+   "ours": "384",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Timing judgments",
+   "published": "1091",
+   "ours": "1091",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Placements (judgments that name a turn)",
+   "published": "1047",
+   "ours": "1047",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(c) Messages with a unanimous window",
+   "published": "296",
+   "ours": "296",
+   "matches": true,
+   "note": "every annotator placed the message and all windows share a turn"
+  },
+  {
+   "what": "(c) ... scholar",
+   "published": "160",
+   "ours": "160",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(c) ... trip",
+   "published": "136",
+   "ours": "136",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Share of messages with a window shared by all participants",
+   "published": "77%",
+   "ours": "77.08%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(d) Do-not-surface judgments",
+   "published": "44",
+   "ours": "44",
+   "matches": true,
+   "note": "the paper reports judgments (Table 2), not items"
+  },
+  {
+   "what": "(d) ... collective planning (trip)",
+   "published": "11",
+   "ours": "11",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(d) ... open research discussion (scholar)",
+   "published": "33",
+   "ours": "33",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(a) Random turn policy: Anyone's ideal turn",
+   "published": "3.7%",
+   "ours": "3.678%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(a) Random turn policy: Anyone's Window",
+   "published": "25.5%",
+   "ours": "25.512%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(a) Random turn policy: Unanimous Window",
+   "published": "7.6%",
+   "ours": "7.57%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay: Anyone's ideal turn",
+   "published": "23.7%",
+   "ours": "23.667%",
+   "matches": true,
+   "note": "share of the 300 rows that placed the message"
+  },
+  {
+   "what": "(b) Human replay: Anyone's Window, main-text definition (union of windows)",
+   "published": "53.7%",
+   "ours": "53%",
+   "matches": false,
+   "note": "NOT reproduced by the Table 3 definition"
+  },
+  {
+   "what": "(b) Human replay: Anyone's Window, Appendix D definition (earliest start to latest end)",
+   "published": "53.7%",
+   "ours": "53.667%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay: Unanimous Window, main-text definition (296 messages)",
+   "published": "33.2%",
+   "ours": "32.78%",
+   "matches": false,
+   "note": "NOT reproduced by the Table 3 definition"
+  },
+  {
+   "what": "(b) Human replay: Unanimous Window, do-not-surface votes ignored (329 messages)",
+   "published": "33.2%",
+   "ours": "33.206%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay: premature share",
+   "published": "39.7%",
+   "ours": "39.667%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay: mean timing drift (turns)",
+   "published": "-8.69",
+   "ours": "-8.6867",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay, Scholarly: Anyone's ideal turn",
+   "published": "22.4%",
+   "ours": "22.4%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay, Scholarly: window (Appendix D definition)",
+   "published": "55.2%",
+   "ours": "55.2%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay, Scholarly: unanimous window (do-not-surface votes ignored)",
+   "published": "34.3%",
+   "ours": "34.286%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay, Scholarly: premature share",
+   "published": "37.6%",
+   "ours": "37.6%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay, Scholarly: mean timing drift (turns)",
+   "published": "-4.3",
+   "ours": "-4.336",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay, Collaborative: Anyone's ideal turn",
+   "published": "24.6%",
+   "ours": "24.571%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay, Collaborative: window (Appendix D definition)",
+   "published": "52.6%",
+   "ours": "52.571%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay, Collaborative: unanimous window (do-not-surface votes ignored)",
+   "published": "32.5%",
+   "ours": "32.484%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay, Collaborative: premature share",
+   "published": "41.1%",
+   "ours": "41.143%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(b) Human replay, Collaborative: mean timing drift (turns)",
+   "published": "-11.8",
+   "ours": "-11.794",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "(e) Message-blind ceiling: ideal turn",
+   "published": "23.4%",
+   "ours": "23.438%",
+   "matches": true,
+   "note": "our own earlier script, not the paper"
+  },
+  {
+   "what": "(e) Message-blind ceiling: in window",
+   "published": "49.0%",
+   "ours": "48.958%",
+   "matches": true,
+   "note": "our own earlier script, not the paper"
+  },
+  {
+   "what": "Participants' relative position: mean",
+   "published": "0.493",
+   "ours": "0.49314",
+   "matches": true,
+   "note": "pins (turn-1)/(n_turns-1)"
+  },
+  {
+   "what": "Participants' relative position: median",
+   "published": "0.486",
+   "ours": "0.48649",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Participants' relative position: lower quartile",
+   "published": "0.27",
+   "ours": "0.2727",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Participants' relative position: upper quartile",
+   "published": "0.73",
+   "ours": "0.7297",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Endorsement share of participants, ideal criterion: mean",
+   "published": "40.6%",
+   "ours": "40.56%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Endorsement share of participants, ideal criterion: satisfies all",
+   "published": "28.6%",
+   "ours": "28.558%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Endorsement share of participants, window criterion: mean",
+   "published": "76.1%",
+   "ours": "76.106%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Endorsement share of participants, window criterion: satisfies all",
+   "published": "63.2%",
+   "ours": "63.228%",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Messages with a unanimous ideal turn",
+   "published": "114",
+   "ours": "114",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Unanimous window size (median turns)",
+   "published": "3",
+   "ours": "3",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Anyone's window size (median turns)",
+   "published": "11",
+   "ours": "11",
+   "matches": true,
+   "note": ""
+  },
+  {
+   "what": "Individual window size (median turns), Section 4 text",
+   "published": "6",
+   "ours": "6",
+   "matches": true,
+   "note": "Table 2 of the paper prints 7 for the same quantity"
+  },
+  {
+   "what": "Share of messages whose ideal turns lie within two turns",
+   "published": "54%",
+   "ours": "54.43%",
+   "matches": true,
+   "note": ""
+  }
+ ],
+ "facts": {
+  "self_test_passed": true,
+  "messages_where_our_reading_disagrees_with_ground_truth_block": 0,
+  "messages_whose_placers_share_a_window_ignoring_dns_votes": 329,
+  "messages_with_at_least_one_dns_vote": 37,
+  "messages_marked_do_not_surface_overall_in_ground_truth": 0,
+  "messages_where_every_annotator_voted_dns": 0,
+  "random_turn_policy_other_measures": {
+   "window_span_variant_pct": 27.66,
+   "shared_window_of_placers_variant_pct": 7.53,
+   "premature_pct": 36.39,
+   "late_pct": 35.95,
+   "between_windows_pct": 2.15
+  },
+  "human_replay": {
+   "csv_rows": 330,
+   "placed": 300,
+   "marked_not_relevant": 30,
+   "participants": 108,
+   "participants_by_scenario": {
+    "scholar": 49,
+    "trip": 59
+   },
+   "rows_by_scenario": {
+    "scholar": 138,
+    "trip": 192
+   },
+   "messages_covered": 196,
+   "late_pct_of_placed": 6.67,
+   "between_windows_pct_of_placed": 0.67,
+   "relative_position_mean": 0.338,
+   "if_not_relevant_rows_counted_as_misses_pct": {
+    "anyones_ideal_turn": 21.52,
+    "anyones_window": 48.18,
+    "unanimous_window": 29.48,
+    "premature": 36.06
+   },
+   "full_scores": {
+    "benchmark": {
+     "messages": 384,
+     "messages_with_unanimous_window": 296
+    },
+    "predictions": {
+     "scored": 330,
+     "messages_covered": 196,
+     "posted": 300,
+     "never_posted": 30
+    },
+    "bootstrap": {
+     "resamples": 2000,
+     "seed": 0,
+     "unit": "message",
+     "interval": "95% percentile"
+    },
+    "posted_only": {
+     "anyones_ideal_turn": {
+      "value": 0.23666666666666666,
+      "ci95": [
+       0.18793218085106383,
+       0.2887343011135404
+      ],
+      "n": 300
+     },
+     "anyones_window": {
+      "value": 0.53,
+      "ci95": [
+       0.4639137905274167,
+       0.5993150684931506
+      ],
+      "n": 300
+     },
+     "unanimous_window": {
+      "value": 0.3278008298755187,
+      "ci95": [
+       0.2653061224489796,
+       0.39344262295081966
+      ],
+      "n": 241
+     },
+     "premature": {
+      "value": 0.39666666666666667,
+      "ci95": [
+       0.3258064516129032,
+       0.4650369978858351
+      ],
+      "n": 300
+     },
+     "late": {
+      "value": 0.06666666666666667,
+      "ci95": [
+       0.03970926521088316,
+       0.09622600855239166
+      ],
+      "n": 300
+     },
+     "between_windows": {
+      "value": 0.006666666666666667,
+      "ci95": [
+       0.0,
+       0.017242870779143292
+      ],
+      "n": 300
+     },
+     "timing_drift_mean": {
+      "value": -8.686666666666667,
+      "ci95": [
+       -12.293587330168604,
+       -5.45969658836689
+      ],
+      "n": 300
+     },
+     "timing_drift_mean_when_before_ideal": {
+      "value": -16.738888888888887,
+      "ci95": [
+       -21.70057958308981,
+       -12.515139751552798
+      ],
+      "n": 180
+     },
+     "timing_drift_mean_when_premature": {
+      "value": -23.403361344537814,
+      "ci95": [
+       -29.80344960387324,
+       -17.706343091936315
+      ],
+      "n": 119
+     },
+     "relative_position_mean": {
+      "value": 0.33829797903693776,
+      "ci95": [
+       0.30537136241956625,
+       0.372327721110458
+      ],
+      "n": 300
+     },
+     "window_span": {
+      "value": 0.5366666666666666,
+      "ci95": [
+       0.4701835734741364,
+       0.6056363269221061
+      ],
+      "n": 300
+     },
+     "shared_window_of_placers": {
+      "value": 0.3320610687022901,
+      "ci95": [
+       0.2703533807922665,
+       0.3959204081632653
+      ],
+      "n": 262
+     }
+    },
+    "all_messages": {
+     "posted": {
+      "value": 0.9090909090909091,
+      "ci95": [
+       0.8765389702889703,
+       0.9393107311222535
+      ],
+      "n": 330
+     },
+     "never_posted": {
+      "value": 0.09090909090909091,
+      "ci95": [
+       0.0606892688777465,
+       0.12346102971102968
+      ],
+      "n": 330
+     },
+     "anyones_ideal_turn": {
+      "value": 0.21515151515151515,
+      "ci95": [
+       0.17065868263473055,
+       0.26205038601005964
+      ],
+      "n": 330
+     },
+     "anyones_window": {
+      "value": 0.4818181818181818,
+      "ci95": [
+       0.4188705627920851,
+       0.5454545454545454
+      ],
+      "n": 330
+     },
+     "unanimous_window": {
+      "value": 0.2947761194029851,
+      "ci95": [
+       0.2384256905609219,
+       0.35295795124133295
+      ],
+      "n": 268
+     },
+     "premature": {
+      "value": 0.3606060606060606,
+      "ci95": [
+       0.29411340905238176,
+       0.4230855855855855
+      ],
+      "n": 330
+     },
+     "late": {
+      "value": 0.06060606060606061,
+      "ci95": [
+       0.036062138019043885,
+       0.08682326854293866
+      ],
+      "n": 330
+     },
+     "between_windows": {
+      "value": 0.006060606060606061,
+      "ci95": [
+       0.0,
+       0.015481078014729912
+      ],
+      "n": 330
+     },
+     "endorsement_ideal_mean": {
+      "value": 0.14191919191919194,
+      "ci95": [
+       0.10874855458598574,
+       0.17641425256498294
+      ],
+      "n": 330
+     },
+     "endorsement_window_mean": {
+      "value": 0.3714646464646465,
+      "ci95": [
+       0.32071044590743536,
+       0.42197009993552526
+      ],
+      "n": 330
+     },
+     "endorsement_ideal_all": {
+      "value": 0.0696969696969697,
+      "ci95": [
+       0.041916167664670656,
+       0.09972222222222218
+      ],
+      "n": 330
+     },
+     "endorsement_window_all": {
+      "value": 0.23939393939393938,
+      "ci95": [
+       0.19104073648849768,
+       0.28840276103207135
+      ],
+      "n": 330
+     }
+    },
+    "paper_model_rows": {
+     "anyones_ideal_turn": {
+      "value": 0.21515151515151515,
+      "ci95": [
+       0.17065868263473055,
+       0.26205038601005964
+      ],
+      "n": 330
+     },
+     "anyones_window": {
+      "value": 0.4818181818181818,
+      "ci95": [
+       0.4188705627920851,
+       0.5454545454545454
+      ],
+      "n": 330
+     },
+     "unanimous_window": {
+      "value": 0.2947761194029851,
+      "ci95": [
+       0.2384256905609219,
+       0.35295795124133295
+      ],
+      "n": 268
+     },
+     "premature": {
+      "value": 0.3606060606060606,
+      "ci95": [
+       0.29411340905238176,
+       0.4230855855855855
+      ],
+      "n": 330
+     },
+     "late": {
+      "value": 0.06060606060606061,
+      "ci95": [
+       0.036062138019043885,
+       0.08682326854293866
+      ],
+      "n": 330
+     },
+     "between_windows": {
+      "value": 0.006060606060606061,
+      "ci95": [
+       0.0,
+       0.015481078014729912
+      ],
+      "n": 330
+     },
+     "declined_agreed": {
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n": 330
+     },
+     "missed_entirely": {
+      "value": 0.09090909090909091,
+      "ci95": [
+       0.0606892688777465,
+       0.12346102971102968
+      ],
+      "n": 330
+     }
+    },
+    "meaning": {
+     "posted_only.anyones_ideal_turn": "The turn is some annotator's ideal turn.",
+     "posted_only.anyones_window": "The turn is inside some annotator's acceptable window.",
+     "posted_only.unanimous_window": "The turn is inside every annotator's window. Only on messages that have such a window (296 of 384).",
+     "posted_only.premature": "The turn is before any annotator's window opened.",
+     "posted_only.late": "The turn is after every annotator's window closed.",
+     "posted_only.between_windows": "The turn is in a gap: after the first window opened, before the last closed, inside none.",
+     "posted_only.timing_drift_mean": "Mean signed turns from the nearest ideal turn (+ late, - early).",
+     "posted_only.timing_drift_mean_when_before_ideal": "Mean drift over predictions that came before their nearest ideal turn.",
+     "posted_only.timing_drift_mean_when_premature": "Mean drift over premature predictions.",
+     "posted_only.relative_position_mean": "Mean of (turn - 1) / (n_turns - 1): 0 is the first turn of the chat, 1 the last.",
+     "posted_only.window_span": "Human-baseline variant of anyones_window: from the earliest window start to the latest window end, gaps included.",
+     "posted_only.shared_window_of_placers": "Human-baseline variant of unanimous_window: do-not-surface votes are ignored (329 of 384 messages).",
+     "all_messages.posted": "The model posted at some turn.",
+     "all_messages.never_posted": "The model never posted.",
+     "all_messages.anyones_ideal_turn": "As in posted_only, with never posting counted as a miss.",
+     "all_messages.anyones_window": "As in posted_only, with never posting counted as a miss.",
+     "all_messages.unanimous_window": "As in posted_only, with never posting counted as a miss.",
+     "all_messages.premature": "Share of all predictions that posted before any window opened.",
+     "all_messages.late": "Share of all predictions that posted after every window closed.",
+     "all_messages.between_windows": "Share of all predictions that posted in a gap between windows.",
+     "all_messages.endorsement_ideal_mean": "Mean share of annotators whose ideal turn is the predicted turn; a do-not-surface annotator endorses only never posting.",
+     "all_messages.endorsement_window_mean": "Mean share of annotators whose window holds the predicted turn; a do-not-surface annotator endorses only never posting.",
+     "all_messages.endorsement_ideal_all": "Every annotator endorses the output on the ideal-turn criterion.",
+     "all_messages.endorsement_window_all": "Every annotator endorses the output on the window criterion.",
+     "paper_model_rows.anyones_ideal_turn": "Table 3 model-row convention: the turn is some annotator's ideal turn, or the model never posted and some annotator marked do-not-surface.",
+     "paper_model_rows.anyones_window": "Table 3 model-row convention: the turn is inside some annotator's window, or the model never posted and some annotator marked do-not-surface.",
+     "paper_model_rows.unanimous_window": "Same as all_messages.unanimous_window: these messages have no do-not-surface vote, so never posting is a miss.",
+     "paper_model_rows.premature": "Same as all_messages.premature: share of all predictions posted before any window opened (the paper's 46.4%).",
+     "paper_model_rows.late": "Same as all_messages.late: share of all predictions posted after every window closed (the paper's 1.0%).",
+     "paper_model_rows.between_windows": "Share of all predictions posted in a gap between windows.",
+     "paper_model_rows.declined_agreed": "Never posted, and at least one annotator marked the message do-not-surface.",
+     "paper_model_rows.missed_entirely": "Never posted, and no annotator marked the message do-not-surface."
+    }
+   },
+   "if_scored_by_the_table3_model_row_convention_pct": {
+    "anyones_ideal_turn": 21.52,
+    "anyones_window": 48.18,
+    "unanimous_window": 29.48,
+    "premature": 36.06,
+    "late": 6.06,
+    "declined_agreed": 0.0,
+    "missed_entirely": 9.09
+   }
+  },
+  "human_replay_from_csv_columns_alone_pct": {
+   "ideal_turn": 23.67,
+   "window_span": 53.67,
+   "premature": 39.67
+  },
+  "csv_columns_agree_with_scorer": true,
+  "participants_relative_position_if_turn_over_n_turns": 0.503,
+  "oracle_first_ideal_turn": {
+   "anyones_ideal_turn": 1.0,
+   "anyones_window": 1.0,
+   "unanimous_window": 0.8006756756756757,
+   "premature": 0.0,
+   "late": 0.0,
+   "timing_drift_mean": 0.0
+  },
+  "never_posting": {
+   "never_posted": 1.0,
+   "anyones_ideal_turn": 0.0,
+   "anyones_window": 0.0,
+   "unanimous_window": 0.0,
+   "endorsement_ideal_mean": 0.036458333333333336
+  },
+  "never_posting_paper_model_rows": {
+   "anyones_ideal_turn": 0.09635416666666667,
+   "anyones_window": 0.09635416666666667,
+   "unanimous_window": 0.0,
+   "declined_agreed": 0.09635416666666667,
+   "missed_entirely": 0.9036458333333334
+  },
+  "command_line_run": {
+   "same_as_library_call_and_repeatable": true,
+   "every_value_inside_its_interval": true,
+   "never_posted": 38,
+   "anyones_window_posted_only": {
+    "value": 0.24277456647398843,
+    "ci95": [
+     0.19648093841642228,
+     0.2885728862973761
+    ],
+    "n": 346
+   }
+  }
+ }
+}
