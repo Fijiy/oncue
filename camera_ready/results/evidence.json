@@ -1,0 +1,2323 @@
+{
+  "fp_s0": {
+    "all": {
+      "ideal": 50.0200908,
+      "strict": 48.1782626,
+      "window": 81.4252254,
+      "win_nonideal": 31.4051346,
+      "between": 0.2352227,
+      "premature": 6.5533782,
+      "late": 1.2140962,
+      "never": 12.4139057,
+      "endorse": 30.5347283,
+      "endorse_window": 66.4074267,
+      "relpos_posted": 45.3581173,
+      "ideal_chat_ci95": [
+        45.0487022,
+        54.6354164
+      ],
+      "window_chat_ci95": [
+        77.6869755,
+        84.703157
+      ],
+      "strict_chat_ci95": [
+        42.8202006,
+        53.3224114
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 49.667205,
+      "strict": 48.1049102,
+      "window": 81.2558583,
+      "win_nonideal": 31.5886533,
+      "between": 0.2941679,
+      "premature": 6.5008042,
+      "late": 1.0197484,
+      "never": 12.491716,
+      "endorse": 30.4635179,
+      "endorse_window": 65.7989524,
+      "relpos_posted": 46.2938777,
+      "ideal_chat_ci95": [
+        43.7399767,
+        55.1288813
+      ],
+      "window_chat_ci95": [
+        77.2271411,
+        84.9281152
+      ],
+      "strict_chat_ci95": [
+        42.1061749,
+        53.8898438
+      ]
+    },
+    "fold_0": {
+      "ideal": 51.404489,
+      "strict": 48.4660298,
+      "window": 82.0896658,
+      "win_nonideal": 30.6851768,
+      "between": 0.0039758,
+      "premature": 6.75963,
+      "late": 1.9765377,
+      "never": 12.10865,
+      "endorse": 30.8140921,
+      "endorse_window": 68.7945181,
+      "relpos_posted": 41.7030571
+    },
+    "fold_1": {
+      "ideal": 54.7927924,
+      "strict": 52.9764809,
+      "window": 86.2007842,
+      "win_nonideal": 31.4079918,
+      "between": 0.7095735,
+      "premature": 5.741447,
+      "late": 1.4661596,
+      "never": 7.6983471,
+      "endorse": 27.479109,
+      "endorse_window": 67.1505996,
+      "relpos_posted": 49.0619819
+    },
+    "fold_2": {
+      "ideal": 43.5021721,
+      "strict": 41.6916318,
+      "window": 79.3675449,
+      "win_nonideal": 35.8653728,
+      "between": 0.0272191,
+      "premature": 9.9532706,
+      "late": 1.2079755,
+      "never": 11.2545302,
+      "endorse": 27.5767174,
+      "endorse_window": 64.5194218,
+      "relpos_posted": 45.079587
+    },
+    "fold_3": {
+      "ideal": 50.1164615,
+      "strict": 48.7703042,
+      "window": 78.7446403,
+      "win_nonideal": 28.6281788,
+      "between": 0.2980216,
+      "premature": 2.7572048,
+      "late": 0.5508079,
+      "never": 18.9954827,
+      "endorse": 33.8544566,
+      "endorse_window": 67.5338193,
+      "relpos_posted": 50.2215068
+    },
+    "fold_4": {
+      "ideal": 50.4367036,
+      "strict": 49.1770855,
+      "window": 80.6048987,
+      "win_nonideal": 30.1681951,
+      "between": 0.1509021,
+      "premature": 7.2093275,
+      "late": 0.8212882,
+      "never": 12.4732017,
+      "endorse": 33.2033786,
+      "endorse_window": 64.1591533,
+      "relpos_posted": 41.3038317
+    }
+  },
+  "fp_s1": {
+    "all": {
+      "ideal": 45.9538331,
+      "strict": 44.276923,
+      "window": 78.554514,
+      "win_nonideal": 32.6006809,
+      "between": 0.7739956,
+      "premature": 6.6767325,
+      "late": 2.4272895,
+      "never": 13.2443785,
+      "endorse": 27.8873877,
+      "endorse_window": 64.0305646,
+      "relpos_posted": 47.0632924,
+      "ideal_chat_ci95": [
+        41.018467,
+        50.7224571
+      ],
+      "window_chat_ci95": [
+        74.7459561,
+        82.0246907
+      ],
+      "strict_chat_ci95": [
+        38.9283503,
+        49.3993504
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 45.0062364,
+      "strict": 43.7330185,
+      "window": 77.7528654,
+      "win_nonideal": 32.746629,
+      "between": 0.9682056,
+      "premature": 6.9684672,
+      "late": 2.378473,
+      "never": 13.2052067,
+      "endorse": 27.6424955,
+      "endorse_window": 62.9461246,
+      "relpos_posted": 47.7965406,
+      "ideal_chat_ci95": [
+        39.489918,
+        49.9403906
+      ],
+      "window_chat_ci95": [
+        73.3875006,
+        81.6568474
+      ],
+      "strict_chat_ci95": [
+        38.002804,
+        49.0283634
+      ]
+    },
+    "fold_0": {
+      "ideal": 49.6713276,
+      "strict": 46.4107024,
+      "window": 81.6994433,
+      "win_nonideal": 32.0281157,
+      "between": 0.0120947,
+      "premature": 5.5322346,
+      "late": 2.6188004,
+      "never": 13.3980522,
+      "endorse": 28.8481188,
+      "endorse_window": 68.2849062,
+      "relpos_posted": 44.1802978
+    },
+    "fold_1": {
+      "ideal": 48.4327389,
+      "strict": 47.1487203,
+      "window": 81.0985644,
+      "win_nonideal": 32.6658255,
+      "between": 2.6000081,
+      "premature": 9.5203174,
+      "late": 1.2875023,
+      "never": 6.7776265,
+      "endorse": 24.6401916,
+      "endorse_window": 62.3604749,
+      "relpos_posted": 48.0130502
+    },
+    "fold_2": {
+      "ideal": 40.0579729,
+      "strict": 38.2887317,
+      "window": 74.0056482,
+      "win_nonideal": 33.9476753,
+      "between": 0.1078033,
+      "premature": 7.1336943,
+      "late": 2.5197692,
+      "never": 18.0023262,
+      "endorse": 26.3012901,
+      "endorse_window": 61.5521971,
+      "relpos_posted": 47.2932416
+    },
+    "fold_3": {
+      "ideal": 45.3291332,
+      "strict": 44.9300417,
+      "window": 77.9769055,
+      "win_nonideal": 32.6477723,
+      "between": 0.7046037,
+      "premature": 6.1556372,
+      "late": 2.0824495,
+      "never": 13.4794956,
+      "endorse": 29.9270088,
+      "endorse_window": 66.0236485,
+      "relpos_posted": 50.6387199
+    },
+    "fold_4": {
+      "ideal": 46.3373078,
+      "strict": 44.7702486,
+      "window": 78.0385122,
+      "win_nonideal": 31.7012044,
+      "between": 0.4720818,
+      "premature": 5.0322925,
+      "late": 3.5856015,
+      "never": 14.4385713,
+      "endorse": 29.8559273,
+      "endorse_window": 62.0952731,
+      "relpos_posted": 45.3992311
+    }
+  },
+  "fp_s2": {
+    "all": {
+      "ideal": 47.5454007,
+      "strict": 45.3389507,
+      "window": 77.4308976,
+      "win_nonideal": 29.8854969,
+      "between": 0.5055618,
+      "premature": 4.5468162,
+      "late": 1.839519,
+      "never": 17.8836554,
+      "endorse": 28.8568731,
+      "endorse_window": 63.4703723,
+      "relpos_posted": 47.2360852,
+      "ideal_chat_ci95": [
+        42.4365201,
+        52.2039322
+      ],
+      "window_chat_ci95": [
+        73.1268284,
+        81.104674
+      ],
+      "strict_chat_ci95": [
+        40.1570569,
+        50.1434928
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 46.4703658,
+      "strict": 44.719446,
+      "window": 75.769218,
+      "win_nonideal": 29.2988522,
+      "between": 0.6342481,
+      "premature": 5.1186649,
+      "late": 1.5230604,
+      "never": 18.7057283,
+      "endorse": 28.4716033,
+      "endorse_window": 61.6228297,
+      "relpos_posted": 47.6508013,
+      "ideal_chat_ci95": [
+        40.6974035,
+        51.7629799
+      ],
+      "window_chat_ci95": [
+        71.1002115,
+        80.2301743
+      ],
+      "strict_chat_ci95": [
+        38.8319538,
+        49.8994507
+      ]
+    },
+    "fold_0": {
+      "ideal": 51.7628454,
+      "strict": 47.7693151,
+      "window": 83.9497945,
+      "win_nonideal": 32.1869491,
+      "between": 0.0007155,
+      "premature": 2.3034096,
+      "late": 3.0810106,
+      "never": 14.6586,
+      "endorse": 30.3683159,
+      "endorse_window": 70.7184238,
+      "relpos_posted": 45.6862771
+    },
+    "fold_1": {
+      "ideal": 45.7741803,
+      "strict": 44.0695302,
+      "window": 78.3544066,
+      "win_nonideal": 32.5802264,
+      "between": 2.0589979,
+      "premature": 8.6002936,
+      "late": 1.3124362,
+      "never": 11.3785157,
+      "endorse": 23.0179198,
+      "endorse_window": 59.6821219,
+      "relpos_posted": 47.4319554
+    },
+    "fold_2": {
+      "ideal": 43.3041039,
+      "strict": 40.9392275,
+      "window": 72.9891238,
+      "win_nonideal": 29.6850199,
+      "between": 0.0169488,
+      "premature": 5.823166,
+      "late": 1.5264727,
+      "never": 22.0091651,
+      "endorse": 27.7322789,
+      "endorse_window": 61.7077569,
+      "relpos_posted": 47.6958878
+    },
+    "fold_3": {
+      "ideal": 46.5529382,
+      "strict": 45.1377908,
+      "window": 70.5979177,
+      "win_nonideal": 24.0449796,
+      "between": 0.2402275,
+      "premature": 3.1103225,
+      "late": 1.3062349,
+      "never": 26.1604447,
+      "endorse": 30.1227413,
+      "endorse_window": 60.0085118,
+      "relpos_posted": 52.4548173
+    },
+    "fold_4": {
+      "ideal": 50.2882602,
+      "strict": 48.803548,
+      "window": 80.806417,
+      "win_nonideal": 30.5181568,
+      "between": 0.2166891,
+      "premature": 2.8219938,
+      "late": 1.927675,
+      "never": 15.7119372,
+      "endorse": 33.0800435,
+      "endorse_window": 64.9427803,
+      "relpos_posted": 43.9509253
+    }
+  },
+  "bce_s0": {
+    "all": {
+      "ideal": 40.2276982,
+      "strict": 38.8154802,
+      "window": 71.7256534,
+      "win_nonideal": 31.4979552,
+      "between": 0.4568356,
+      "premature": 11.6888321,
+      "late": 1.2440777,
+      "never": 16.2968192,
+      "endorse": 24.4220596,
+      "endorse_window": 56.8327137,
+      "relpos_posted": 42.9574548,
+      "ideal_chat_ci95": [
+        35.1749425,
+        44.5937043
+      ],
+      "window_chat_ci95": [
+        67.615611,
+        75.3480717
+      ],
+      "strict_chat_ci95": [
+        33.6581656,
+        43.4362979
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 38.8449318,
+      "strict": 37.5661419,
+      "window": 70.4258007,
+      "win_nonideal": 31.5808688,
+      "between": 0.555205,
+      "premature": 10.8043533,
+      "late": 1.3164726,
+      "never": 18.1769584,
+      "endorse": 23.8227793,
+      "endorse_window": 55.3418314,
+      "relpos_posted": 44.5334963,
+      "ideal_chat_ci95": [
+        32.7908185,
+        44.1667435
+      ],
+      "window_chat_ci95": [
+        65.857949,
+        74.9279194
+      ],
+      "strict_chat_ci95": [
+        31.6327749,
+        42.8698041
+      ]
+    },
+    "fold_0": {
+      "ideal": 45.6523969,
+      "strict": 43.7167303,
+      "window": 76.8250756,
+      "win_nonideal": 31.1726787,
+      "between": 0.070925,
+      "premature": 15.1587107,
+      "late": 0.9600668,
+      "never": 8.9208885,
+      "endorse": 26.7730827,
+      "endorse_window": 62.6815595,
+      "relpos_posted": 37.402874
+    },
+    "fold_1": {
+      "ideal": 36.5266362,
+      "strict": 35.189001,
+      "window": 71.0168152,
+      "win_nonideal": 34.490179,
+      "between": 1.33955,
+      "premature": 15.8434777,
+      "late": 1.4127038,
+      "never": 11.7250884,
+      "endorse": 17.9158041,
+      "endorse_window": 51.5769237,
+      "relpos_posted": 44.2150073
+    },
+    "fold_2": {
+      "ideal": 37.762975,
+      "strict": 35.7444478,
+      "window": 72.0116417,
+      "win_nonideal": 34.2486667,
+      "between": 0.0578147,
+      "premature": 10.0668935,
+      "late": 1.2826386,
+      "never": 18.5995387,
+      "endorse": 23.0463694,
+      "endorse_window": 57.8045328,
+      "relpos_posted": 43.9212432
+    },
+    "fold_3": {
+      "ideal": 38.5434068,
+      "strict": 38.0823301,
+      "window": 67.9446707,
+      "win_nonideal": 29.4012639,
+      "between": 0.5801695,
+      "premature": 9.0983748,
+      "late": 0.964433,
+      "never": 21.8734287,
+      "endorse": 26.7631231,
+      "endorse_window": 57.1980103,
+      "relpos_posted": 49.8677938
+    },
+    "fold_4": {
+      "ideal": 42.5076646,
+      "strict": 41.2813743,
+      "window": 70.5264648,
+      "win_nonideal": 28.0188001,
+      "between": 0.2616387,
+      "premature": 8.1514967,
+      "late": 1.5807024,
+      "never": 20.7059878,
+      "endorse": 27.7262243,
+      "endorse_window": 54.8508006,
+      "relpos_posted": 40.6686156
+    }
+  },
+  "bce_s1": {
+    "all": {
+      "ideal": 39.8096341,
+      "strict": 38.2152108,
+      "window": 72.4285659,
+      "win_nonideal": 32.6189317,
+      "between": 0.5368648,
+      "premature": 11.99617,
+      "late": 1.5626701,
+      "never": 15.0701527,
+      "endorse": 23.9602303,
+      "endorse_window": 57.1478175,
+      "relpos_posted": 43.2543857,
+      "ideal_chat_ci95": [
+        34.9142847,
+        44.2239861
+      ],
+      "window_chat_ci95": [
+        68.6010027,
+        75.8452989
+      ],
+      "strict_chat_ci95": [
+        33.0916779,
+        42.9031404
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 39.7694863,
+      "strict": 38.260265,
+      "window": 72.5157428,
+      "win_nonideal": 32.7462565,
+      "between": 0.6609723,
+      "premature": 11.5261634,
+      "late": 1.5279033,
+      "never": 15.2784394,
+      "endorse": 24.254562,
+      "endorse_window": 56.9041719,
+      "relpos_posted": 44.3355855,
+      "ideal_chat_ci95": [
+        34.1742114,
+        44.9964768
+      ],
+      "window_chat_ci95": [
+        68.301913,
+        76.5569913
+      ],
+      "strict_chat_ci95": [
+        32.3640355,
+        43.6547009
+      ]
+    },
+    "fold_0": {
+      "ideal": 39.9671371,
+      "strict": 38.0384594,
+      "window": 72.0865641,
+      "win_nonideal": 32.1194269,
+      "between": 0.0499813,
+      "premature": 13.8400419,
+      "late": 1.6990626,
+      "never": 14.2530279,
+      "endorse": 22.8055444,
+      "endorse_window": 58.103658,
+      "relpos_posted": 39.0634793
+    },
+    "fold_1": {
+      "ideal": 41.0279296,
+      "strict": 39.569318,
+      "window": 74.1038351,
+      "win_nonideal": 33.0759055,
+      "between": 1.4091246,
+      "premature": 11.4803614,
+      "late": 1.0148962,
+      "never": 13.4503942,
+      "endorse": 20.7625473,
+      "endorse_window": 54.6894699,
+      "relpos_posted": 46.0871958
+    },
+    "fold_2": {
+      "ideal": 35.4844925,
+      "strict": 33.9113773,
+      "window": 74.0668376,
+      "win_nonideal": 38.5823451,
+      "between": 0.129624,
+      "premature": 14.7185801,
+      "late": 1.586347,
+      "never": 11.0717265,
+      "endorse": 22.0039932,
+      "endorse_window": 58.6730008,
+      "relpos_posted": 41.696392
+    },
+    "fold_3": {
+      "ideal": 40.0914423,
+      "strict": 39.2533272,
+      "window": 68.3616971,
+      "win_nonideal": 28.2702548,
+      "between": 0.7515232,
+      "premature": 10.423804,
+      "late": 1.593739,
+      "never": 19.7073518,
+      "endorse": 27.5839875,
+      "endorse_window": 57.970186,
+      "relpos_posted": 49.8786888
+    },
+    "fold_4": {
+      "ideal": 42.5699162,
+      "strict": 40.4559647,
+      "window": 73.2115336,
+      "win_nonideal": 30.6416173,
+      "between": 0.3769868,
+      "premature": 9.3555956,
+      "late": 1.9143692,
+      "never": 17.2554664,
+      "endorse": 26.9079136,
+      "endorse_window": 56.3149613,
+      "relpos_posted": 40.4346156
+    }
+  },
+  "bce_s2": {
+    "all": {
+      "ideal": 41.3098914,
+      "strict": 39.6158449,
+      "window": 71.9120748,
+      "win_nonideal": 30.6021834,
+      "between": 0.4229089,
+      "premature": 9.9532135,
+      "late": 1.6157655,
+      "never": 17.7900838,
+      "endorse": 24.8004234,
+      "endorse_window": 57.6101017,
+      "relpos_posted": 44.0259759,
+      "ideal_chat_ci95": [
+        36.162514,
+        46.0785241
+      ],
+      "window_chat_ci95": [
+        67.904872,
+        75.6040176
+      ],
+      "strict_chat_ci95": [
+        34.1676158,
+        44.5942037
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 40.966464,
+      "strict": 39.6305656,
+      "window": 70.9930251,
+      "win_nonideal": 30.0265611,
+      "between": 0.5203067,
+      "premature": 10.4805622,
+      "late": 1.4044499,
+      "never": 17.9375544,
+      "endorse": 24.9652637,
+      "endorse_window": 56.6175244,
+      "relpos_posted": 44.4728184,
+      "ideal_chat_ci95": [
+        34.7965681,
+        46.8636494
+      ],
+      "window_chat_ci95": [
+        66.0472445,
+        75.574154
+      ],
+      "strict_chat_ci95": [
+        33.3521841,
+        45.6615549
+      ]
+    },
+    "fold_0": {
+      "ideal": 42.6571836,
+      "strict": 39.5580943,
+      "window": 75.5175775,
+      "win_nonideal": 32.8603939,
+      "between": 0.0408097,
+      "premature": 7.8843841,
+      "late": 2.4447726,
+      "never": 17.2115453,
+      "endorse": 24.1537422,
+      "endorse_window": 61.5040588,
+      "relpos_posted": 42.2883511
+    },
+    "fold_1": {
+      "ideal": 40.9976428,
+      "strict": 39.5338475,
+      "window": 71.2056869,
+      "win_nonideal": 30.2080441,
+      "between": 0.9613315,
+      "premature": 11.9097838,
+      "late": 1.1176087,
+      "never": 16.2693845,
+      "endorse": 20.1643162,
+      "endorse_window": 52.3932526,
+      "relpos_posted": 45.9857295
+    },
+    "fold_2": {
+      "ideal": 37.1384874,
+      "strict": 35.4090622,
+      "window": 71.6883343,
+      "win_nonideal": 34.5498469,
+      "between": 0.1549576,
+      "premature": 12.1232576,
+      "late": 1.5160931,
+      "never": 16.2467826,
+      "endorse": 23.901223,
+      "endorse_window": 58.1835348,
+      "relpos_posted": 43.9946812
+    },
+    "fold_3": {
+      "ideal": 40.0153641,
+      "strict": 39.5077673,
+      "window": 67.33803,
+      "win_nonideal": 27.3226658,
+      "between": 0.4202021,
+      "premature": 10.1674082,
+      "late": 1.2413604,
+      "never": 21.3405962,
+      "endorse": 27.9660286,
+      "endorse_window": 58.0698357,
+      "relpos_posted": 47.6083501
+    },
+    "fold_4": {
+      "ideal": 45.6906765,
+      "strict": 44.1150212,
+      "window": 73.452708,
+      "win_nonideal": 27.7620315,
+      "between": 0.5473736,
+      "premature": 7.6949737,
+      "late": 1.7250835,
+      "never": 18.1555165,
+      "endorse": 28.0124059,
+      "endorse_window": 57.8609563,
+      "relpos_posted": 40.658746
+    }
+  },
+  "blind_s0": {
+    "all": {
+      "ideal": 5.1852787,
+      "strict": 4.649138,
+      "window": 26.1714087,
+      "win_nonideal": 20.98613,
+      "between": 2.1878747,
+      "premature": 33.4493405,
+      "late": 25.2154323,
+      "never": 13.5120845,
+      "endorse": 2.5195853,
+      "endorse_window": 14.5815395,
+      "relpos_posted": 43.5658674,
+      "ideal_chat_ci95": [
+        4.3938239,
+        5.9644439
+      ],
+      "window_chat_ci95": [
+        21.4127918,
+        30.817877
+      ],
+      "strict_chat_ci95": [
+        3.9781857,
+        5.2646452
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 5.0883196,
+      "strict": 4.7705598,
+      "window": 25.663561,
+      "win_nonideal": 20.5752414,
+      "between": 2.5155552,
+      "premature": 34.4265362,
+      "late": 24.6362919,
+      "never": 13.0758156,
+      "endorse": 2.5635146,
+      "endorse_window": 14.466124,
+      "relpos_posted": 43.9548659,
+      "ideal_chat_ci95": [
+        4.2204825,
+        5.9531681
+      ],
+      "window_chat_ci95": [
+        21.0290188,
+        30.6323295
+      ],
+      "strict_chat_ci95": [
+        3.9752724,
+        5.5381821
+      ]
+    },
+    "fold_0": {
+      "ideal": 5.5656568,
+      "strict": 4.1727912,
+      "window": 28.1637344,
+      "win_nonideal": 22.5980776,
+      "between": 0.9023587,
+      "premature": 29.6157265,
+      "late": 27.487445,
+      "never": 15.223601,
+      "endorse": 2.3472473,
+      "endorse_window": 15.0343232,
+      "relpos_posted": 42.0011338
+    },
+    "fold_1": {
+      "ideal": 5.3915313,
+      "strict": 5.1706739,
+      "window": 32.1401464,
+      "win_nonideal": 26.7486151,
+      "between": 5.2232659,
+      "premature": 41.5062569,
+      "late": 16.7778823,
+      "never": 4.5733058,
+      "endorse": 2.3142394,
+      "endorse_window": 16.8919356,
+      "relpos_posted": 38.995001
+    },
+    "fold_2": {
+      "ideal": 4.0376776,
+      "strict": 3.609349,
+      "window": 25.2259511,
+      "win_nonideal": 21.1882735,
+      "between": 0.3489417,
+      "premature": 34.404352,
+      "late": 25.9593531,
+      "never": 14.4897308,
+      "endorse": 2.0527906,
+      "endorse_window": 13.4024752,
+      "relpos_posted": 42.8152816
+    },
+    "fold_3": {
+      "ideal": 5.28554,
+      "strict": 4.8469087,
+      "window": 17.6323175,
+      "win_nonideal": 12.3467775,
+      "between": 2.9224918,
+      "premature": 27.329611,
+      "late": 25.5217913,
+      "never": 27.0324197,
+      "endorse": 3.0174579,
+      "endorse_window": 11.6397437,
+      "relpos_posted": 53.8983336
+    },
+    "fold_4": {
+      "ideal": 5.6710572,
+      "strict": 5.4811975,
+      "window": 27.1266845,
+      "win_nonideal": 21.4556274,
+      "between": 1.6613155,
+      "premature": 34.0110576,
+      "late": 30.2365449,
+      "never": 7.1542571,
+      "endorse": 2.9078409,
+      "endorse_window": 15.7576643,
+      "relpos_posted": 42.8367944
+    }
+  },
+  "no_mass_s0": {
+    "all": {
+      "ideal": 49.5933749,
+      "strict": 47.5030247,
+      "window": 80.8239693,
+      "win_nonideal": 31.2305944,
+      "between": 0.4141465,
+      "premature": 4.9055271,
+      "late": 1.5524635,
+      "never": 14.3942439,
+      "endorse": 30.2293073,
+      "endorse_window": 66.1466554,
+      "relpos_posted": 46.7129436,
+      "ideal_chat_ci95": [
+        44.9804002,
+        53.8227366
+      ],
+      "window_chat_ci95": [
+        77.0803183,
+        84.0046898
+      ],
+      "strict_chat_ci95": [
+        42.5571983,
+        51.975703
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 48.6528713,
+      "strict": 46.6129198,
+      "window": 79.1837577,
+      "win_nonideal": 30.5308865,
+      "between": 0.5192624,
+      "premature": 4.469603,
+      "late": 1.6092602,
+      "never": 16.2580682,
+      "endorse": 29.5971102,
+      "endorse_window": 64.1856934,
+      "relpos_posted": 48.1898434,
+      "ideal_chat_ci95": [
+        43.1275429,
+        53.3254849
+      ],
+      "window_chat_ci95": [
+        75.1532218,
+        82.8210457
+      ],
+      "strict_chat_ci95": [
+        41.1338506,
+        51.5819193
+      ]
+    },
+    "fold_0": {
+      "ideal": 53.2830428,
+      "strict": 50.9949746,
+      "window": 87.2586452,
+      "win_nonideal": 33.9756024,
+      "between": 0.0017689,
+      "premature": 6.6156907,
+      "late": 1.3296454,
+      "never": 7.0823179,
+      "endorse": 32.7094653,
+      "endorse_window": 73.8396603,
+      "relpos_posted": 41.491117
+    },
+    "fold_1": {
+      "ideal": 55.163548,
+      "strict": 51.5737745,
+      "window": 82.2476762,
+      "win_nonideal": 27.0841282,
+      "between": 1.2229898,
+      "premature": 3.5960879,
+      "late": 2.1410209,
+      "never": 14.3819988,
+      "endorse": 27.6128358,
+      "endorse_window": 63.6742132,
+      "relpos_posted": 51.4649465
+    },
+    "fold_2": {
+      "ideal": 45.2151735,
+      "strict": 43.4656071,
+      "window": 78.1211368,
+      "win_nonideal": 32.9059632,
+      "between": 0.0094609,
+      "premature": 5.2226673,
+      "late": 1.1674174,
+      "never": 17.2288841,
+      "endorse": 29.8615647,
+      "endorse_window": 65.4257834,
+      "relpos_posted": 47.4368409
+    },
+    "fold_3": {
+      "ideal": 45.6862501,
+      "strict": 44.3890131,
+      "window": 76.8248062,
+      "win_nonideal": 31.1385561,
+      "between": 0.4437949,
+      "premature": 4.0757311,
+      "late": 1.5765767,
+      "never": 18.3763281,
+      "endorse": 30.023736,
+      "endorse_window": 65.377411,
+      "relpos_posted": 51.0909319
+    },
+    "fold_4": {
+      "ideal": 48.4458551,
+      "strict": 46.9561656,
+      "window": 79.4128583,
+      "win_nonideal": 30.9670033,
+      "between": 0.4105566,
+      "premature": 4.9327744,
+      "late": 1.5619939,
+      "never": 15.1715063,
+      "endorse": 30.8942918,
+      "endorse_window": 62.3345805,
+      "relpos_posted": 43.0940416
+    }
+  },
+  "wrong_s0": {
+    "all": {
+      "ideal": 8.8561922,
+      "strict": 0.0489786,
+      "window": 9.3215765,
+      "win_nonideal": 0.4653843,
+      "between": 0.0421124,
+      "premature": 0.227748,
+      "late": 2.1262151,
+      "never": 97.0895616,
+      "endorse": 0.0256046,
+      "endorse_window": 0.2196214,
+      "relpos_posted": 66.213016,
+      "ideal_chat_ci95": [
+        5.0618161,
+        13.1063655
+      ],
+      "window_chat_ci95": [
+        5.5455005,
+        13.616045
+      ],
+      "strict_chat_ci95": [
+        0.0132879,
+        0.1036306
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 8.1881249,
+      "strict": 0.0596652,
+      "window": 8.7516222,
+      "win_nonideal": 0.5634973,
+      "between": 0.0125889,
+      "premature": 0.262796,
+      "late": 2.3230425,
+      "never": 96.77841,
+      "endorse": 0.0311295,
+      "endorse_window": 0.265544,
+      "relpos_posted": 68.6820782,
+      "ideal_chat_ci95": [
+        3.9536757,
+        13.2298001
+      ],
+      "window_chat_ci95": [
+        4.4779468,
+        13.7455806
+      ],
+      "strict_chat_ci95": [
+        0.0155597,
+        0.1230133
+      ]
+    },
+    "fold_0": {
+      "ideal": 11.4770714,
+      "strict": 0.007054,
+      "window": 11.5575508,
+      "win_nonideal": 0.0804794,
+      "between": 0.1579352,
+      "premature": 0.0902522,
+      "late": 1.3540458,
+      "never": 98.3102334,
+      "endorse": 0.0039298,
+      "endorse_window": 0.0394636,
+      "relpos_posted": 47.7457591
+    },
+    "fold_1": {
+      "ideal": 13.0009189,
+      "strict": 0.123232,
+      "window": 13.0810654,
+      "win_nonideal": 0.0801466,
+      "between": 0.0051738,
+      "premature": 0.067819,
+      "late": 6.1376066,
+      "never": 93.5860221,
+      "endorse": 0.0793354,
+      "endorse_window": 0.1506431,
+      "relpos_posted": 82.2184755
+    },
+    "fold_2": {
+      "ideal": 12.3147624,
+      "strict": 0.0383128,
+      "window": 14.0194357,
+      "win_nonideal": 1.7046733,
+      "between": 0.0030191,
+      "premature": 0.492847,
+      "late": 0.953025,
+      "never": 96.8081227,
+      "endorse": 0.0207222,
+      "endorse_window": 0.6281932,
+      "relpos_posted": 50.3745359
+    },
+    "fold_3": {
+      "ideal": 2.7773374,
+      "strict": 0.003752,
+      "window": 2.796671,
+      "win_nonideal": 0.0193336,
+      "between": 0.0406684,
+      "premature": 0.0693504,
+      "late": 0.0619192,
+      "never": 99.8049763,
+      "endorse": 0.002424,
+      "endorse_window": 0.0155982,
+      "relpos_posted": 38.8121451
+    },
+    "fold_4": {
+      "ideal": 4.2520634,
+      "strict": 0.0701517,
+      "window": 4.6392132,
+      "win_nonideal": 0.3871499,
+      "between": 0.003682,
+      "premature": 0.4008381,
+      "late": 2.0321557,
+      "never": 97.1060226,
+      "endorse": 0.0205798,
+      "endorse_window": 0.2423925,
+      "relpos_posted": 61.3747621
+    }
+  },
+  "local": {
+    "all": {
+      "ideal": 10.5887849,
+      "strict": 9.1630726,
+      "window": 35.9350947,
+      "win_nonideal": 25.3463099,
+      "between": 1.1136044,
+      "premature": 35.7001326,
+      "late": 9.1140728,
+      "never": 19.5628078,
+      "endorse": 5.3477761,
+      "endorse_window": 23.0579944,
+      "relpos_posted": 33.4990545,
+      "ideal_chat_ci95": [
+        9.1531592,
+        12.0938157
+      ],
+      "window_chat_ci95": [
+        32.1224561,
+        39.5880614
+      ],
+      "strict_chat_ci95": [
+        7.9386619,
+        10.4119017
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 11.0471872,
+      "strict": 9.7041814,
+      "window": 36.4822841,
+      "win_nonideal": 25.4350969,
+      "between": 1.2777452,
+      "premature": 36.0757048,
+      "late": 8.2952057,
+      "never": 19.2120659,
+      "endorse": 5.6882156,
+      "endorse_window": 23.5728629,
+      "relpos_posted": 34.1368596,
+      "ideal_chat_ci95": [
+        9.3929201,
+        12.7809286
+      ],
+      "window_chat_ci95": [
+        32.2955973,
+        40.6836932
+      ],
+      "strict_chat_ci95": [
+        8.3908108,
+        11.0383413
+      ]
+    },
+    "fold_0": {
+      "ideal": 8.7904372,
+      "strict": 7.0402612,
+      "window": 33.7884288,
+      "win_nonideal": 24.9979915,
+      "between": 0.4696672,
+      "premature": 34.2267338,
+      "late": 12.3265511,
+      "never": 20.9387951,
+      "endorse": 4.012206,
+      "endorse_window": 21.0381256,
+      "relpos_posted": 30.9422477
+    },
+    "fold_1": {
+      "ideal": 12.3198158,
+      "strict": 10.1732675,
+      "window": 39.0691364,
+      "win_nonideal": 26.7493207,
+      "between": 2.0101871,
+      "premature": 37.8264422,
+      "late": 5.3679776,
+      "never": 17.8728049,
+      "endorse": 5.6229437,
+      "endorse_window": 22.8259011,
+      "relpos_posted": 33.5544962
+    },
+    "fold_2": {
+      "ideal": 9.6865831,
+      "strict": 8.3642516,
+      "window": 35.9848823,
+      "win_nonideal": 26.2982992,
+      "between": 0.2318689,
+      "premature": 37.082708,
+      "late": 8.4359909,
+      "never": 19.5868814,
+      "endorse": 4.9127424,
+      "endorse_window": 22.8962734,
+      "relpos_posted": 31.8018328
+    },
+    "fold_3": {
+      "ideal": 10.5432517,
+      "strict": 9.2461582,
+      "window": 31.3902764,
+      "win_nonideal": 20.8470247,
+      "between": 1.5441146,
+      "premature": 31.0261026,
+      "late": 7.8900618,
+      "never": 29.4465381,
+      "endorse": 5.9943347,
+      "endorse_window": 22.8504487,
+      "relpos_posted": 39.8609798
+    },
+    "fold_4": {
+      "ideal": 11.6340933,
+      "strict": 11.0210083,
+      "window": 39.1326901,
+      "win_nonideal": 27.4985967,
+      "between": 1.3680992,
+      "premature": 37.9886705,
+      "late": 11.4162943,
+      "never": 10.707331,
+      "endorse": 6.2554942,
+      "endorse_window": 25.6623559,
+      "relpos_posted": 32.6204768
+    }
+  },
+  "base": {
+    "all": {
+      "ideal": 6.4243723,
+      "strict": 5.9159206,
+      "window": 25.3996119,
+      "win_nonideal": 18.9752397,
+      "between": 1.3189514,
+      "premature": 50.2968546,
+      "late": 11.0432684,
+      "never": 12.4497653,
+      "endorse": 3.6126298,
+      "endorse_window": 16.1779129,
+      "relpos_posted": 26.7043489,
+      "ideal_chat_ci95": [
+        4.9832954,
+        7.8935181
+      ],
+      "window_chat_ci95": [
+        20.9865712,
+        29.3146877
+      ],
+      "strict_chat_ci95": [
+        4.579876,
+        7.1864654
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 5.325876,
+      "strict": 5.1274844,
+      "window": 24.4634754,
+      "win_nonideal": 19.1375995,
+      "between": 1.5628938,
+      "premature": 51.9811357,
+      "late": 10.0314966,
+      "never": 12.15939,
+      "endorse": 3.2504509,
+      "endorse_window": 15.3125666,
+      "relpos_posted": 25.7345052,
+      "ideal_chat_ci95": [
+        4.0506628,
+        6.6059878
+      ],
+      "window_chat_ci95": [
+        19.5852143,
+        29.5151163
+      ],
+      "strict_chat_ci95": [
+        3.8453682,
+        6.4342368
+      ]
+    },
+    "fold_0": {
+      "ideal": 10.7338578,
+      "strict": 9.0090162,
+      "window": 29.0721474,
+      "win_nonideal": 18.3382896,
+      "between": 0.3619467,
+      "premature": 43.6892903,
+      "late": 15.0125271,
+      "never": 13.58893,
+      "endorse": 5.0334855,
+      "endorse_window": 19.5727329,
+      "relpos_posted": 30.5720644
+    },
+    "fold_1": {
+      "ideal": 4.0662357,
+      "strict": 3.9132568,
+      "window": 19.8575967,
+      "win_nonideal": 15.791361,
+      "between": 2.0058957,
+      "premature": 67.2502407,
+      "late": 3.6233575,
+      "never": 7.4158884,
+      "endorse": 1.929179,
+      "endorse_window": 11.1229016,
+      "relpos_posted": 18.2566162
+    },
+    "fold_2": {
+      "ideal": 5.122765,
+      "strict": 4.7902373,
+      "window": 28.0087955,
+      "win_nonideal": 22.8860305,
+      "between": 0.4994154,
+      "premature": 50.9532847,
+      "late": 11.4063309,
+      "never": 9.4647012,
+      "endorse": 3.2796226,
+      "endorse_window": 16.0906409,
+      "relpos_posted": 27.062127
+    },
+    "fold_3": {
+      "ideal": 5.7802785,
+      "strict": 5.5382805,
+      "window": 20.3526419,
+      "win_nonideal": 14.5723634,
+      "between": 1.9070531,
+      "premature": 41.5614169,
+      "late": 16.1766001,
+      "never": 20.2442859,
+      "endorse": 3.7952877,
+      "endorse_window": 15.0027419,
+      "relpos_posted": 36.2964562
+    },
+    "fold_4": {
+      "ideal": 6.3556333,
+      "strict": 6.2885196,
+      "window": 29.2141472,
+      "win_nonideal": 22.8585138,
+      "between": 1.8849985,
+      "premature": 47.5670191,
+      "late": 9.2926165,
+      "never": 12.1083326,
+      "endorse": 4.0223114,
+      "endorse_window": 18.9464604,
+      "relpos_posted": 23.2785527
+    }
+  },
+  "json": {
+    "all": {
+      "ideal": 11.6436603,
+      "strict": 11.5242324,
+      "window": 38.9891662,
+      "win_nonideal": 27.3455059,
+      "between": 0.776995,
+      "premature": 55.9837988,
+      "late": 2.9443717,
+      "never": 1.4250963,
+      "endorse": 6.8715535,
+      "endorse_window": 26.4567699,
+      "relpos_posted": 24.0886414,
+      "ideal_chat_ci95": [
+        9.3478778,
+        14.0245238
+      ],
+      "window_chat_ci95": [
+        32.633051,
+        45.2541399
+      ],
+      "strict_chat_ci95": [
+        9.2161297,
+        13.8821791
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 10.7448567,
+      "strict": 10.608573,
+      "window": 38.1384264,
+      "win_nonideal": 27.3935697,
+      "between": 0.8575611,
+      "premature": 56.578729,
+      "late": 2.8945453,
+      "never": 1.6670219,
+      "endorse": 6.2661238,
+      "endorse_window": 25.45273,
+      "relpos_posted": 24.8251597,
+      "ideal_chat_ci95": [
+        8.1489831,
+        13.4522445
+      ],
+      "window_chat_ci95": [
+        30.5956857,
+        46.2573643
+      ],
+      "strict_chat_ci95": [
+        8.0153167,
+        13.2871669
+      ]
+    },
+    "fold_0": {
+      "ideal": 15.1697362,
+      "strict": 15.1164348,
+      "window": 42.3266841,
+      "win_nonideal": 27.1569478,
+      "between": 0.4609279,
+      "premature": 53.6498418,
+      "late": 3.1398443,
+      "never": 0.4760034,
+      "endorse": 9.2467007,
+      "endorse_window": 30.3956953,
+      "relpos_posted": 21.2338017
+    },
+    "fold_1": {
+      "ideal": 7.3511844,
+      "strict": 7.306475,
+      "window": 34.1495582,
+      "win_nonideal": 26.7983739,
+      "between": 1.3444295,
+      "premature": 62.8340705,
+      "late": 1.2091633,
+      "never": 0.5074879,
+      "endorse": 4.0393248,
+      "endorse_window": 20.7829567,
+      "relpos_posted": 21.5543183
+    },
+    "fold_2": {
+      "ideal": 12.4586625,
+      "strict": 12.4256861,
+      "window": 40.7249236,
+      "win_nonideal": 28.2662611,
+      "between": 0.1321265,
+      "premature": 54.5675102,
+      "late": 3.23093,
+      "never": 1.3774861,
+      "endorse": 6.9479449,
+      "endorse_window": 27.2797013,
+      "relpos_posted": 23.4599625
+    },
+    "fold_3": {
+      "ideal": 12.9374257,
+      "strict": 12.8586511,
+      "window": 36.9868063,
+      "win_nonideal": 24.0493806,
+      "between": 0.2320046,
+      "premature": 54.514519,
+      "late": 5.4833661,
+      "never": 2.8620785,
+      "endorse": 8.682786,
+      "endorse_window": 28.7337763,
+      "relpos_posted": 31.6710765
+    },
+    "fold_4": {
+      "ideal": 10.3353328,
+      "strict": 9.9509317,
+      "window": 40.5195317,
+      "win_nonideal": 30.1841989,
+      "between": 1.6891064,
+      "premature": 54.3460124,
+      "late": 1.8279419,
+      "never": 2.0018087,
+      "endorse": 5.5430465,
+      "endorse_window": 25.1835824,
+      "relpos_posted": 23.2309773
+    }
+  },
+  "cross": {
+    "all": {
+      "ideal": 42.217286,
+      "strict": 40.6073817,
+      "window": 76.9806833,
+      "win_nonideal": 34.7633973,
+      "between": 0.3795065,
+      "premature": 10.6270403,
+      "late": 1.2096261,
+      "never": 12.413048,
+      "endorse": 25.6650597,
+      "endorse_window": 61.3019693,
+      "relpos_posted": 44.309934,
+      "ideal_chat_ci95": [
+        36.8713732,
+        47.4849961
+      ],
+      "window_chat_ci95": [
+        72.7151324,
+        80.6679739
+      ],
+      "strict_chat_ci95": [
+        35.1369454,
+        45.923632
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 41.6253273,
+      "strict": 40.1749958,
+      "window": 76.4773874,
+      "win_nonideal": 34.85206,
+      "between": 0.474714,
+      "premature": 10.1973825,
+      "late": 1.1387589,
+      "never": 13.1620887,
+      "endorse": 25.7631191,
+      "endorse_window": 60.2922534,
+      "relpos_posted": 45.527544,
+      "ideal_chat_ci95": [
+        34.8022346,
+        47.8924943
+      ],
+      "window_chat_ci95": [
+        71.6001317,
+        80.7265141
+      ],
+      "strict_chat_ci95": [
+        33.7681766,
+        46.4644821
+      ]
+    },
+    "fold_0": {
+      "ideal": 44.5395854,
+      "strict": 42.303665,
+      "window": 78.9551522,
+      "win_nonideal": 34.4155667,
+      "between": 0.0060001,
+      "premature": 12.3126207,
+      "late": 1.4876437,
+      "never": 9.4745038,
+      "endorse": 25.2803648,
+      "endorse_window": 65.2631624,
+      "relpos_posted": 39.7277397
+    },
+    "fold_1": {
+      "ideal": 40.2195969,
+      "strict": 39.261977,
+      "window": 77.8321437,
+      "win_nonideal": 37.6125468,
+      "between": 1.5836516,
+      "premature": 13.8086736,
+      "late": 1.3959901,
+      "never": 6.3371609,
+      "endorse": 21.4243209,
+      "endorse_window": 58.5328507,
+      "relpos_posted": 45.2493002
+    },
+    "fold_2": {
+      "ideal": 38.2557191,
+      "strict": 35.6956381,
+      "window": 74.437016,
+      "win_nonideal": 36.1812969,
+      "between": 0.009311,
+      "premature": 10.7712536,
+      "late": 0.8004195,
+      "never": 16.5420809,
+      "endorse": 23.5264322,
+      "endorse_window": 59.4327954,
+      "relpos_posted": 45.0313032
+    },
+    "fold_3": {
+      "ideal": 44.8159347,
+      "strict": 43.4571874,
+      "window": 75.0928395,
+      "win_nonideal": 30.2769048,
+      "between": 0.1886949,
+      "premature": 10.1998959,
+      "late": 0.7058365,
+      "never": 15.1714805,
+      "endorse": 30.2041175,
+      "endorse_window": 62.335182,
+      "relpos_posted": 47.5107492
+    },
+    "fold_4": {
+      "ideal": 43.4806678,
+      "strict": 42.5833793,
+      "window": 78.4845738,
+      "win_nonideal": 35.003906,
+      "between": 0.115381,
+      "premature": 6.0488417,
+      "late": 1.6271233,
+      "never": 14.6213686,
+      "endorse": 28.212271,
+      "endorse_window": 61.0137961,
+      "relpos_posted": 44.5013126
+    }
+  },
+  "fp": {
+    "all": {
+      "ideal": 47.8397749,
+      "strict": 45.9313788,
+      "window": 79.136879,
+      "win_nonideal": 31.2971042,
+      "between": 0.5049267,
+      "premature": 5.9256423,
+      "late": 1.8269682,
+      "never": 14.5139799,
+      "endorse": 29.0929964,
+      "endorse_window": 64.6361212,
+      "relpos_posted": 46.5362646,
+      "ideal_chat_ci95": [
+        43.1595646,
+        52.3345358
+      ],
+      "window_chat_ci95": [
+        75.39961,
+        82.4119415
+      ],
+      "strict_chat_ci95": [
+        40.7176152,
+        50.8527711
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 47.0479357,
+      "strict": 45.5191249,
+      "window": 78.2593139,
+      "win_nonideal": 31.2113781,
+      "between": 0.6322072,
+      "premature": 6.1959788,
+      "late": 1.6404272,
+      "never": 14.8008837,
+      "endorse": 28.8592056,
+      "endorse_window": 63.4559689,
+      "relpos_posted": 47.235724,
+      "ideal_chat_ci95": [
+        41.5663735,
+        51.8618893
+      ],
+      "window_chat_ci95": [
+        74.0099675,
+        82.0346229
+      ],
+      "strict_chat_ci95": [
+        39.9908222,
+        50.5847719
+      ]
+    },
+    "fold_0": {
+      "ideal": 50.9462207,
+      "strict": 47.5486824,
+      "window": 82.5796345,
+      "win_nonideal": 31.6334139,
+      "between": 0.0055953,
+      "premature": 4.8650914,
+      "late": 2.5587829,
+      "never": 13.3884341,
+      "endorse": 30.0101756,
+      "endorse_window": 69.2659494,
+      "relpos_posted": 43.8369808
+    },
+    "fold_1": {
+      "ideal": 49.6665705,
+      "strict": 48.0649105,
+      "window": 81.8845851,
+      "win_nonideal": 32.2180146,
+      "between": 1.7895265,
+      "premature": 7.9540193,
+      "late": 1.355366,
+      "never": 8.6181631,
+      "endorse": 25.0457401,
+      "endorse_window": 63.0643988,
+      "relpos_posted": 48.1783662
+    },
+    "fold_2": {
+      "ideal": 42.288083,
+      "strict": 40.3065303,
+      "window": 75.4541056,
+      "win_nonideal": 33.1660227,
+      "between": 0.0506571,
+      "premature": 7.6367103,
+      "late": 1.7514058,
+      "never": 17.0886739,
+      "endorse": 27.2034288,
+      "endorse_window": 62.5931253,
+      "relpos_posted": 46.6296849
+    },
+    "fold_3": {
+      "ideal": 47.3328443,
+      "strict": 46.2793789,
+      "window": 75.7731545,
+      "win_nonideal": 28.4403102,
+      "between": 0.4142843,
+      "premature": 4.0077215,
+      "late": 1.3131641,
+      "never": 19.545141,
+      "endorse": 31.3014022,
+      "endorse_window": 64.5219932,
+      "relpos_posted": 51.0542891
+    },
+    "fold_4": {
+      "ideal": 49.0207572,
+      "strict": 47.5836274,
+      "window": 79.8166093,
+      "win_nonideal": 30.7958521,
+      "between": 0.279891,
+      "premature": 5.0212046,
+      "late": 2.1115216,
+      "never": 14.2079034,
+      "endorse": 32.0464498,
+      "endorse_window": 63.7324023,
+      "relpos_posted": 43.5321901
+    }
+  },
+  "bce": {
+    "all": {
+      "ideal": 40.4490746,
+      "strict": 38.8821786,
+      "window": 72.022098,
+      "win_nonideal": 31.5730234,
+      "between": 0.4722031,
+      "premature": 11.2127385,
+      "late": 1.4741711,
+      "never": 16.3856852,
+      "endorse": 24.3942378,
+      "endorse_window": 57.1968776,
+      "relpos_posted": 43.4081804,
+      "ideal_chat_ci95": [
+        35.6062937,
+        44.954335
+      ],
+      "window_chat_ci95": [
+        68.2462929,
+        75.4843249
+      ],
+      "strict_chat_ci95": [
+        33.8247081,
+        43.4152566
+      ]
+    },
+    "folds_1_4": {
+      "ideal": 39.860294,
+      "strict": 38.4856575,
+      "window": 71.3115229,
+      "win_nonideal": 31.4512288,
+      "between": 0.578828,
+      "premature": 10.9370263,
+      "late": 1.4162753,
+      "never": 17.1309841,
+      "endorse": 24.347535,
+      "endorse_window": 56.2878426,
+      "relpos_posted": 44.4460222,
+      "ideal_chat_ci95": [
+        34.0143588,
+        45.0779606
+      ],
+      "window_chat_ci95": [
+        66.9920267,
+        75.4543669
+      ],
+      "strict_chat_ci95": [
+        32.6300481,
+        43.9437829
+      ]
+    },
+    "fold_0": {
+      "ideal": 42.7589059,
+      "strict": 40.4377613,
+      "window": 74.8097391,
+      "win_nonideal": 32.0508332,
+      "between": 0.0539053,
+      "premature": 12.2943789,
+      "late": 1.7013007,
+      "never": 13.4618206,
+      "endorse": 24.5774564,
+      "endorse_window": 60.7630921,
+      "relpos_posted": 39.5092775
+    },
+    "fold_1": {
+      "ideal": 39.5174029,
+      "strict": 38.0973888,
+      "window": 72.1087791,
+      "win_nonideal": 32.5913762,
+      "between": 1.2366687,
+      "premature": 13.0778743,
+      "late": 1.1817362,
+      "never": 13.8149557,
+      "endorse": 19.6142225,
+      "endorse_window": 52.8865487,
+      "relpos_posted": 45.4151414
+    },
+    "fold_2": {
+      "ideal": 36.7953183,
+      "strict": 35.0216291,
+      "window": 72.5889379,
+      "win_nonideal": 35.7936196,
+      "between": 0.1141321,
+      "premature": 12.3029104,
+      "late": 1.4616929,
+      "never": 15.3060159,
+      "endorse": 22.9838618,
+      "endorse_window": 58.2203561,
+      "relpos_posted": 43.1667563
+    },
+    "fold_3": {
+      "ideal": 39.5500711,
+      "strict": 38.9478082,
+      "window": 67.8814659,
+      "win_nonideal": 28.3313948,
+      "between": 0.5839649,
+      "premature": 9.896529,
+      "late": 1.2665108,
+      "never": 20.9737923,
+      "endorse": 27.4377131,
+      "endorse_window": 57.7460107,
+      "relpos_posted": 49.1218315
+    },
+    "fold_4": {
+      "ideal": 43.5894191,
+      "strict": 41.9507868,
+      "window": 72.3969021,
+      "win_nonideal": 28.807483,
+      "between": 0.395333,
+      "premature": 8.4006887,
+      "late": 1.7400517,
+      "never": 18.7056569,
+      "endorse": 27.5488479,
+      "endorse_window": 56.3422394,
+      "relpos_posted": 40.585912
+    }
+  },
+  "mix": {
+    "all": {
+      "ideal": 46.7056756,
+      "strict": 46.6060937,
+      "window": 77.4097403,
+      "win_nonideal": 30.7040647,
+      "between": 0.7779382,
+      "premature": 4.6937623,
+      "late": 1.6385496,
+      "never": 15.5795915,
+      "endorse": 30.9673619,
+      "endorse_window": 68.8724172,
+      "relpos_posted": 48.4721948
+    },
+    "folds_1_4": {
+      "ideal": 45.1796542,
+      "strict": 45.0704869,
+      "window": 73.922846,
+      "win_nonideal": 28.7431919,
+      "between": 0.9803224,
+      "premature": 4.8645369,
+      "late": 1.6093403,
+      "never": 18.7321216,
+      "endorse": 29.5488535,
+      "endorse_window": 64.7648042,
+      "relpos_posted": 51.2257525
+    },
+    "fold_0": {
+      "ideal": 52.4860598,
+      "strict": 52.422786,
+      "window": 90.6176731,
+      "win_nonideal": 38.1316133,
+      "between": 0.0113312,
+      "premature": 4.046889,
+      "late": 1.7491908,
+      "never": 3.6381898,
+      "endorse": 36.3404998,
+      "endorse_window": 84.4315574,
+      "relpos_posted": 39.6758096
+    },
+    "fold_1": {
+      "ideal": 49.071781,
+      "strict": 49.0201496,
+      "window": 77.1614581,
+      "win_nonideal": 28.089677,
+      "between": 3.7094795,
+      "premature": 6.8425014,
+      "late": 2.3489823,
+      "never": 9.9892102,
+      "endorse": 23.211199,
+      "endorse_window": 63.5116575,
+      "relpos_posted": 48.1887315
+    },
+    "fold_2": {
+      "ideal": 34.4568637,
+      "strict": 34.4567752,
+      "window": 64.9064224,
+      "win_nonideal": 30.4495587,
+      "between": 8.27e-05,
+      "premature": 9.6382434,
+      "late": 0.4554314,
+      "never": 24.9999086,
+      "endorse": 23.1246482,
+      "endorse_window": 59.0840222,
+      "relpos_posted": 57.2061088
+    },
+    "fold_3": {
+      "ideal": 51.360401,
+      "strict": 51.360401,
+      "window": 83.1086209,
+      "win_nonideal": 31.74822,
+      "between": 0.0032701,
+      "premature": 0.4544224,
+      "late": 0.2836609,
+      "never": 16.1500257,
+      "endorse": 40.7539766,
+      "endorse_window": 75.6801266,
+      "relpos_posted": 57.2442626
+    },
+    "fold_4": {
+      "ideal": 48.2590748,
+      "strict": 47.9079287,
+      "window": 73.8471932,
+      "win_nonideal": 25.5881184,
+      "between": 0.0014522,
+      "premature": 1.013951,
+      "late": 2.9760831,
+      "never": 22.5124666,
+      "endorse": 34.7333225,
+      "endorse_window": 64.4450628,
+      "relpos_posted": 44.2855794
+    }
+  },
+  "trip": {
+    "all": {
+      "ideal": 52.5949142,
+      "strict": 52.2293197,
+      "window": 81.9254249,
+      "win_nonideal": 29.3305107,
+      "between": 0.2181684,
+      "premature": 5.1054046,
+      "late": 1.4652802,
+      "never": 11.6513164,
+      "endorse": 34.7220202,
+      "endorse_window": 71.9900298,
+      "relpos_posted": 48.1368095
+    },
+    "folds_1_4": {
+      "ideal": 50.4780478,
+      "strict": 50.0244845,
+      "window": 80.429557,
+      "win_nonideal": 29.9515092,
+      "between": 0.274637,
+      "premature": 5.7614753,
+      "late": 1.3926978,
+      "never": 12.5951961,
+      "endorse": 32.5182904,
+      "endorse_window": 69.3684902,
+      "relpos_posted": 50.4240534
+    },
+    "fold_0": {
+      "ideal": 60.6133476,
+      "strict": 60.5809683,
+      "window": 87.5915913,
+      "win_nonideal": 26.9782437,
+      "between": 0.0042723,
+      "premature": 2.6202883,
+      "late": 1.7402133,
+      "never": 8.0760141,
+      "endorse": 43.0694814,
+      "endorse_window": 81.9201044,
+      "relpos_posted": 39.8989378
+    },
+    "fold_1": {
+      "ideal": 59.5076402,
+      "strict": 57.79425,
+      "window": 89.0322403,
+      "win_nonideal": 29.5246001,
+      "between": 0.9958313,
+      "premature": 4.4328569,
+      "late": 2.875507,
+      "never": 4.3769548,
+      "endorse": 27.0764217,
+      "endorse_window": 72.8461163,
+      "relpos_posted": 49.1320188
+    },
+    "fold_2": {
+      "ideal": 39.3310779,
+      "strict": 39.329719,
+      "window": 71.6693081,
+      "win_nonideal": 32.3382302,
+      "between": 0.027915,
+      "premature": 12.7321957,
+      "late": 1.1973409,
+      "never": 14.3745991,
+      "endorse": 25.8317797,
+      "endorse_window": 62.4227009,
+      "relpos_posted": 55.5998744
+    },
+    "fold_3": {
+      "ideal": 53.7752298,
+      "strict": 53.7752298,
+      "window": 86.3659531,
+      "win_nonideal": 32.5907233,
+      "between": 0.0166385,
+      "premature": 2.3151657,
+      "late": 0.3982975,
+      "never": 10.9039451,
+      "endorse": 42.6819065,
+      "endorse_window": 79.1158574,
+      "relpos_posted": 55.8509537
+    },
+    "fold_4": {
+      "ideal": 50.9584068,
+      "strict": 50.95529,
+      "window": 77.0819996,
+      "win_nonideal": 26.1235928,
+      "between": 0.0031611,
+      "premature": 2.2066023,
+      "late": 0.827286,
+      "never": 19.8840677,
+      "endorse": 37.8078896,
+      "endorse_window": 66.549417,
+      "relpos_posted": 42.1437287
+    }
+  },
+  "trip_xt": {
+    "all": {
+      "ideal": 40.9652888,
+      "strict": 40.9628167,
+      "window": 75.0025527,
+      "win_nonideal": 34.0372638,
+      "between": 0.177723,
+      "premature": 12.3091017,
+      "late": 1.4654971,
+      "never": 11.0475977,
+      "endorse": 27.2014131,
+      "endorse_window": 62.9104572,
+      "relpos_posted": 46.5864496
+    },
+    "folds_1_4": {
+      "ideal": 39.0856018,
+      "strict": 39.084792,
+      "window": 73.5111706,
+      "win_nonideal": 34.4255688,
+      "between": 0.2245587,
+      "premature": 12.1779917,
+      "late": 1.569593,
+      "never": 12.5174958,
+      "endorse": 26.1653124,
+      "endorse_window": 60.2298351,
+      "relpos_posted": 48.8901944
+    },
+    "fold_0": {
+      "ideal": 48.0853157,
+      "strict": 48.0765467,
+      "window": 80.6517272,
+      "win_nonideal": 32.5664115,
+      "between": 0.0003148,
+      "premature": 12.8057307,
+      "late": 1.0711943,
+      "never": 5.4798021,
+      "endorse": 31.1260368,
+      "endorse_window": 73.0643292,
+      "relpos_posted": 38.5098786
+    },
+    "fold_1": {
+      "ideal": 31.5916282,
+      "strict": 31.5908582,
+      "window": 69.0268146,
+      "win_nonideal": 37.4351863,
+      "between": 0.8222592,
+      "premature": 23.2574618,
+      "late": 3.0475329,
+      "never": 3.8467015,
+      "endorse": 14.7339631,
+      "endorse_window": 51.2206717,
+      "relpos_posted": 43.1066017
+    },
+    "fold_2": {
+      "ideal": 33.3303478,
+      "strict": 33.3283918,
+      "window": 67.7601202,
+      "win_nonideal": 34.4297724,
+      "between": 0.012967,
+      "premature": 12.3167069,
+      "late": 1.2374488,
+      "never": 18.6747132,
+      "endorse": 20.7301604,
+      "endorse_window": 58.3402562,
+      "relpos_posted": 56.9863081
+    },
+    "fold_3": {
+      "ideal": 48.0087543,
+      "strict": 48.0087543,
+      "window": 80.620835,
+      "win_nonideal": 32.6120807,
+      "between": 0.0061576,
+      "premature": 9.7550335,
+      "late": 0.9225298,
+      "never": 8.695444,
+      "endorse": 37.85891,
+      "endorse_window": 68.5445563,
+      "relpos_posted": 55.9859417
+    },
+    "fold_4": {
+      "ideal": 46.2474402,
+      "strict": 46.2472239,
+      "window": 78.9743539,
+      "win_nonideal": 32.7269137,
+      "between": 0.0099947,
+      "premature": 2.9206532,
+      "late": 0.9147542,
+      "never": 17.1804603,
+      "endorse": 34.9450802,
+      "endorse_window": 65.2945133,
+      "relpos_posted": 41.9317342
+    }
+  },
+  "dns": {
+    "all": {
+      "ideal": 58.9230538,
+      "strict": 39.8078638,
+      "window": 90.7030465,
+      "win_nonideal": 31.7799928,
+      "between": 0.2656301,
+      "premature": 8.3305093,
+      "late": 0.7008141,
+      "never": 19.11519,
+      "endorse": 18.2917396,
+      "endorse_window": 36.241551,
+      "relpos_posted": 40.6781895
+    },
+    "folds_1_4": {
+      "ideal": 58.5498038,
+      "strict": 41.4761535,
+      "window": 88.2188769,
+      "win_nonideal": 29.6690731,
+      "between": 0.34868,
+      "premature": 10.9163002,
+      "late": 0.5161429,
+      "never": 17.0736503,
+      "endorse": 18.1176474,
+      "endorse_window": 36.9095407,
+      "relpos_posted": 40.3466519
+    },
+    "fold_0": {
+      "ideal": 60.0842759,
+      "strict": 34.6176293,
+      "window": 98.4315744,
+      "win_nonideal": 38.3472985,
+      "between": 0.0072525,
+      "premature": 0.2858265,
+      "late": 1.2753467,
+      "never": 25.4666466,
+      "endorse": 18.8333599,
+      "endorse_window": 34.1633608,
+      "relpos_posted": 41.8257887
+    },
+    "fold_1": {
+      "ideal": 61.7055691,
+      "strict": 48.9913886,
+      "window": 88.2152857,
+      "win_nonideal": 26.5097166,
+      "between": 0.8539371,
+      "premature": 10.7839568,
+      "late": 0.1468203,
+      "never": 12.7141805,
+      "endorse": 21.6379119,
+      "endorse_window": 40.4082637,
+      "relpos_posted": 44.9593044
+    },
+    "fold_2": {
+      "ideal": 60.0846591,
+      "strict": 47.0816875,
+      "window": 89.1204693,
+      "win_nonideal": 29.0358102,
+      "between": 0.0,
+      "premature": 9.8710514,
+      "late": 1.0084793,
+      "never": 13.0029717,
+      "endorse": 21.3081175,
+      "endorse_window": 43.0333492,
+      "relpos_posted": 34.4225731
+    },
+    "fold_3": {
+      "ideal": 98.2173343,
+      "strict": 49.7556716,
+      "window": 98.9240721,
+      "win_nonideal": 0.7067378,
+      "between": 0.0,
+      "premature": 0.6129028,
+      "late": 0.4630251,
+      "never": 48.4616627,
+      "endorse": 16.5852239,
+      "endorse_window": 17.5004714,
+      "relpos_posted": 47.5111009
+    },
+    "fold_4": {
+      "ideal": 25.8168319,
+      "strict": 1.2542792,
+      "window": 80.3967757,
+      "win_nonideal": 54.5799438,
+      "between": 0.0924331,
+      "premature": 19.3063775,
+      "late": 0.2044137,
+      "never": 24.5625527,
+      "endorse": 0.4293392,
+      "endorse_window": 20.1521136,
+      "relpos_posted": 42.0097899
+    }
+  },
+  "other": {
+    "all": {
+      "ideal": 49.0707835,
+      "strict": 49.0707835,
+      "window": 80.4359477,
+      "win_nonideal": 31.3651642,
+      "between": 0.2319804,
+      "premature": 6.3638858,
+      "late": 1.2688266,
+      "never": 11.6993596,
+      "endorse": 31.8401766,
+      "endorse_window": 69.623961,
+      "relpos_posted": 45.8152207
+    },
+    "folds_1_4": {
+      "ideal": 48.7725547,
+      "strict": 48.7725547,
+      "window": 80.5545471,
+      "win_nonideal": 31.7819923,
+      "between": 0.2886775,
+      "premature": 6.056078,
+      "late": 1.0704712,
+      "never": 12.0302262,
+      "endorse": 31.7069868,
+      "endorse_window": 68.7086773,
+      "relpos_posted": 46.8585373
+    },
+    "fold_0": {
+      "ideal": 50.2723429,
+      "strict": 50.2723429,
+      "window": 79.9581125,
+      "win_nonideal": 29.6857696,
+      "between": 0.0035484,
+      "premature": 7.6040391,
+      "late": 2.0679974,
+      "never": 10.3663026,
+      "endorse": 32.3767963,
+      "endorse_window": 73.3116256,
+      "relpos_posted": 41.6897455
+    },
+    "fold_1": {
+      "ideal": 53.640663,
+      "strict": 53.640663,
+      "window": 85.865034,
+      "win_nonideal": 32.224371,
+      "between": 0.6855129,
+      "premature": 4.9010286,
+      "late": 1.6860495,
+      "never": 6.8623749,
+      "endorse": 28.4526418,
+      "endorse_window": 71.6076556,
+      "relpos_posted": 49.7027998
+    },
+    "fold_2": {
+      "ideal": 40.819711,
+      "strict": 40.819711,
+      "window": 77.789866,
+      "win_nonideal": 36.970155,
+      "between": 0.0316222,
+      "premature": 9.9665708,
+      "late": 1.2402469,
+      "never": 10.9716941,
+      "endorse": 28.5907556,
+      "endorse_window": 67.99511,
+      "relpos_posted": 46.7641824
+    },
+    "fold_3": {
+      "ideal": 48.7421508,
+      "strict": 48.7421508,
+      "window": 78.1680851,
+      "win_nonideal": 29.4259343,
+      "between": 0.3065365,
+      "premature": 2.8184705,
+      "late": 0.5533159,
+      "never": 18.1535919,
+      "endorse": 34.3478632,
+      "endorse_window": 68.9633435,
+      "relpos_posted": 50.2702705
+    },
+    "fold_4": {
+      "ideal": 51.7675075,
+      "strict": 51.7675075,
+      "window": 80.6161486,
+      "win_nonideal": 28.8486411,
+      "between": 0.1540626,
+      "premature": 6.5554329,
+      "late": 0.8546327,
+      "never": 11.8197232,
+      "endorse": 34.9749482,
+      "endorse_window": 66.5379122,
+      "relpos_posted": 41.2711863
+    }
+  },
+  "matched_seeds": {
+    "all": {
+      "fp": {
+        "ideal_mean": 47.8397749,
+        "seed_sd": 2.0490498,
+        "seeds": [
+          50.0200908,
+          45.9538331,
+          47.5454007
+        ]
+      },
+      "bce": {
+        "ideal_mean": 40.4490746,
+        "seed_sd": 0.7742407,
+        "seeds": [
+          40.2276982,
+          39.8096341,
+          41.3098914
+        ]
+      },
+      "fp_minus_bce_ideal": {
+        "mean": 7.3907003,
+        "ci95": [
+          5.5985737,
+          9.3469638
+        ]
+      }
+    },
+    "folds_1_4": {
+      "fp": {
+        "ideal_mean": 47.0479357,
+        "seed_sd": 2.3835577,
+        "seeds": [
+          49.667205,
+          45.0062364,
+          46.4703658
+        ]
+      },
+      "bce": {
+        "ideal_mean": 39.860294,
+        "seed_sd": 1.0636772,
+        "seeds": [
+          38.8449318,
+          39.7694863,
+          40.966464
+        ]
+      },
+      "fp_minus_bce_ideal": {
+        "mean": 7.1876417,
+        "ci95": [
+          5.2274561,
+          9.2277534
+        ]
+      }
+    }
+  },
+  "published_6cat": {
+    "strict": 18.612,
+    "win_nonideal": 31.463,
+    "between": 0.354,
+    "premature": 46.389,
+    "late": 0.996,
+    "never": 2.187,
+    "raw_sum": 100.001,
+    "source": "PITCH Figure 4 vector widths via tools/SCORER_CHECK.md (rounded 3dp; raw predictions unreleased)",
+    "window": 50.5,
+    "ideal": 19.0
+  },
+  "count": {
+    "dns": 37,
+    "votes": 44,
+    "chats": 35,
+    "messages": 384,
+    "select": 78,
+    "held": 306,
+    "trip": 158,
+    "a": 70,
+    "b": 88,
+    "lay_decisions": 330,
+    "lay_declined": 30,
+    "lay_placements": 300,
+    "lay_hits": 71
+  },
+  "fig": {
+    "T": 101,
+    "open": 30,
+    "early": 0.0589,
+    "early_base": 0.8192884,
+    "at_open": 0.4197877,
+    "peak": 35,
+    "at_peak": 0.5077607
+  },
+  "endorsement": {
+    "endorse": 34.8625299,
+    "endorse_window": 75.8196004
+  },
+  "participants": {
+    "ideal": 40.5603311,
+    "window": 76.1063356,
+    "placements": 1047
+  }
+}

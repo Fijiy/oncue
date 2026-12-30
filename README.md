@@ -2,10 +2,36 @@
 
 Code, frozen cross-validation split, saved per-turn model outputs, verification suite, and figure scripts for **OnCue**, a LoRA-tuned open-weight language model (`Qwen/Qwen3.5-9B`) trained on participant placement judgments from the [PITCH benchmark](https://arxiv.org/abs/2610.25896) using an exact sequence-level first-post objective.
 
+## WSDM 2027 short paper
+
+OnCue decides when to post a candidate message in a multi-party chat. The first POST ends the decision sequence. We evaluate 384 messages from 35 PITCH conversations with five conversation-level folds.
+
+**Reproduce the camera-ready results** with Python 3.12 from the repository root. This command needs no GPU, downloads or third-party packages.
+
+```sh
+python3 -IB camera_ready/verify.py
+```
+
+| Anyone's Ideal Turn | OnCue | Per-turn BCE |
+|---|---:|---:|
+| Sampled policy, three seeds | **47.8%** | 40.4% |
+| Sampled policy, folds 1–4 only | **47.0%** | 39.9% |
+| Greedy, three seeds | **52.5%** | 48.2% |
+| Calibrated threshold, seed 0 | **52.1%** | 41.4% |
+
+The primary paired gain is **7.4 percentage points** (95% conversation bootstrap interval 5.6 to 9.3). Excluding the fold used for recipe selection gives a gain of 7.2 points (5.2 to 9.2). Greedy and calibrated decisions are secondary comparisons.
+
+[Reproduction guide](camera_ready/README.md) · [Fold results](camera_ready/results/folds.csv) · [Threshold comparisons](camera_ready/results/decision_scores.csv) · [Full metrics](camera_ready/results/evidence.json)
+
+[Figure 1 · Ideal turns](figures/fig_ideal_bars.pdf) · [Figure 2 · Where posts land](figures/fig_where_posts_land.pdf) · [Figure 3 · One conversation](figures/fig_message_turns.pdf)
+
+The November submission reported a single OnCue run at 50.0%. That result is still available as seed 0. The [November results](run/results.json) use message-level intervals. To inspect the previous code and plots, see commit `a2c9e4f`. The camera-ready analysis resamples whole conversations and reports training-seed variation separately.
+
 ## Repository Structure
 
 ```text
 .
+├── camera_ready/                # Matched seeds, calibration, ablations, local baselines and QA checks
 ├── data/pitch/                  # PITCH benchmark dataset, human baseline, and MIT license
 ├── tools/
 │   ├── pitch_score.py           # Fixed PITCH evaluation scorer
@@ -16,7 +42,7 @@ Code, frozen cross-validation split, saved per-turn model outputs, verification 
 ├── run/
 │   ├── split.json               # Frozen 5-fold scenario-stratified conversation split (35 chats)
 │   ├── split_scenario.json      # Scenario split (21 literature chats vs. 14 trip-planning chats)
-│   ├── results.json             # Aggregated metrics and 95% bootstrap intervals reported in the paper
+│   ├── results.json             # Original submission metrics and message bootstrap intervals
 │   ├── code/
 │   │   ├── oncue_common.py      # Streaming WAIT/POST multi-turn format & exact first-post objective
 │   │   ├── train.py             # LoRA fine-tuning (first-post & BCE losses, message-hidden, chat mix)
@@ -35,9 +61,9 @@ Code, frozen cross-validation split, saved per-turn model outputs, verification 
 └── figures/                     # Scripts and compiled vector PDFs for all figures in the paper
 ```
 
-## Quick Verification from Saved Model Outputs (CPU, <15 seconds)
+## Scorer checks and figure generation
 
-All verification and result-aggregation scripts use only the Python 3 standard library. Run from the repository root with `python3 -I`:
+Run these commands from the repository root. Figure compilation also requires Tectonic.
 
 ```bash
 # 1. Verify the PITCH scorer against published PITCH numbers and independent implementation
@@ -48,29 +74,19 @@ python3 -I tools/independent_check/compare.py data/pitch/pitch-benchmark-data.js
 python3 -I run/code/leak_checks.py data/pitch/pitch-benchmark-data.json run/split.json
 python3 -I tools/message_blind_ceiling.py data/pitch/pitch-benchmark-data.json
 
-# 3. Recompute run/results.json (exact expected values & 2,000-resample bootstrap 95% CIs)
+# 3. Recompute the November archive, then the camera-ready analysis
 python3 -I run/code/assemble_results.py
+python3 -IB camera_ready/verify.py
 
-# 4. Regenerate paper figures (writes .tex; compiles .pdf if tectonic is installed)
+# 4. Regenerate all three paper figures with Tectonic
 python3 -I figures/make_fig_ideal_bars.py
 python3 -I figures/make_fig_where_posts_land.py
 python3 -I figures/make_fig_message_turns.py
 ```
 
-### Summary of Cross-Validated Turn-by-Turn Replay Results (`run/results.json`)
+## Original training and evaluation (GPU)
 
-| System / Variant | Anyone's Ideal Turn (%) | Strict Ideal Turn (%) | Anyone's Window (%) | Premature (%) | Never Posted (%) |
-|---|---:|---:|---:|---:|---:|
-| **OnCue** (5-fold CV, seed 0) | **50.0** [46.2, 53.7] | 48.2 | 81.4 | 6.6 | 12.4 |
-| OnCue (second seed) | 46.0 [42.4, 49.7] | 44.3 | 78.6 | 6.7 | 13.2 |
-| Per-turn classification ablation | 40.2 [36.9, 43.6] | 38.8 | 71.7 | 11.7 | 16.3 |
-| Message-hidden ablation | 5.2 [4.7, 5.6] | 4.9 | 26.4 | 36.7 | 12.2 |
-| Wrong-message control | 8.9 [6.1, 11.8] | 0.0 | 9.3 | 0.2 | 97.1 |
-| Untuned Qwen3.5-9B (our format) | 6.4 [5.3, 7.6] | 5.9 | 25.4 | 50.3 | 12.4 |
-| Untuned Qwen3.5-9B (PITCH JSON prompt) | 11.6 [10.0, 13.3] | 11.5 | 39.0 | 56.0 | 1.4 |
-| Cross-scenario transfer (all 384, unseen topic) | 42.2 [38.3, 46.1] | 40.9 | 73.5 | 8.6 | 14.3 |
-
-## Reproducing Training and Evaluation from Scratch (GPU)
+These commands write to the original output paths. Use a fresh clone for retraining. For the 35 additional fits and paired replies see the [follow-up instructions](camera_ready/README.md#optional-gpu-reruns).
 
 Training one fold of `Qwen/Qwen3.5-9B` (`bfloat16`, rank-16 LoRA on attention and MLP projections) takes ~22 minutes on a single 32 GB GPU (e.g., NVIDIA RTX 5090).
 
@@ -132,7 +148,7 @@ python run/code/zeroshot_pitch.py --model Qwen/Qwen3.5-9B     --data data/pitch/
 python run/code/zeroshot_pitch_allturns.py --model Qwen/Qwen3.5-9B     --data data/pitch/pitch-benchmark-data.json     --prev run/out/zeroshot_pitch_base.json --out run/out/zeroshot_pitch_base_allturns.json
 python run/code/mmlu.py --model Qwen/Qwen3.5-9B --which full --out run/out/mmlu_full_base.json
 
-# 5. Aggregate all metrics into run/results.json
+# 5. Aggregate original metrics into run/results.json
 python3 -I run/code/assemble_results.py
 ```
 

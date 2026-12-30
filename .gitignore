@@ -8,3 +8,6 @@ dl/
 *.safetensors
 *.bin
 run/out/xt_control/data_ctrl*.json
+camera_ready/rerun/
+camera_ready/minilm/
+camera_ready/model/

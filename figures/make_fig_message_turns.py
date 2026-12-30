@@ -13,7 +13,7 @@ Standard library only.
 """
 import json, math, os, subprocess, sys
 
-MESSAGE = "bc635b60-959d-4fe3-a4a7-b77a5348f8de"   # the message whose OnCue score is closest to the 50.0% headline
+MESSAGE = "bc635b60-959d-4fe3-a4a7-b77a5348f8de"   # the message whose OnCue score is closest to the original seed-0 score of 50.0%
 OUT = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(OUT, ".."))
 
