@@ -202,7 +202,7 @@ for item in data:
 
 `pitch-benchmark-data.json`: Data was collected through a multi-stage process:
 
-1. **Conversation Stage**: Groups of 3-4 participants engaged in real-time chat conversations on specific topics
+1. **Conversation Stage**: Groups of 2–4 participants engaged in real-time chat conversations on specific topics. OnCue correction to the upstream README based on distinct speakers per chat — 13 chats with two, 18 with three, and 4 with four. These are 96 group memberships. PITCH reports 89 people across the study. The benchmark JSON is unchanged.
 2. **Item Construction** (`phase: "construction"`): After conversations, participants reviewed the transcript and identified moments where external information would have been helpful, then provided the knowledge item text and initial timing judgment
 3. **Cross-Annotation** (`phase: "cross_annotation"`): Independent annotators (including other conversation participants) reviewed conversation + knowledge item pairs and identified optimal timing for AI intervention
 4. **Deliberation** (`phase: "deliberation"`): Annotators with differing judgments discussed to build consensus, producing revised annotations marked with `from_deliberation: true`

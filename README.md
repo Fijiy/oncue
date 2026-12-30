@@ -6,11 +6,14 @@ Code, frozen cross-validation split, saved per-turn model outputs, verification 
 
 OnCue decides when to post a candidate message in a multi-party chat. The first POST ends the decision sequence. We evaluate 384 messages from 35 PITCH conversations with five conversation-level folds.
 
-**Reproduce the camera-ready results** with Python 3.12 from the repository root. This command needs no GPU, downloads or third-party packages.
+**Reproduce the camera-ready results** with Python 3.12 from the repository root. Both commands run offline using only the Python standard library.
 
 ```sh
+python3 -IB camera_ready/audit.py
 python3 -IB camera_ready/verify.py
 ```
+
+The [independent audit](camera_ready/AUDIT.md) maps all 30 matched fold files to their seeds, checks the original labels and split, and reproduces the reply-format counts. The split holds out conversations. After excluding 38 questions whose normalized wording occurred in training, 170 of 172 replies passed the text-format check.
 
 | Anyone's Ideal Turn | OnCue | Per-turn BCE |
 |---|---:|---:|

@@ -1,0 +1,31 @@
+objective,seed,fold,gpu,items,turns,path,sha256
+fp,0,0,RTX 5090,78,5961,run/out/CV_f0/scores_ep3.json,ea0be76f149469cde2af561d07342af3ccd4c61edf77ce45bdfe5f3a5b641a9b
+fp,0,1,RTX 5090,77,6516,run/out/CV_f1/scores_ep3.json,10cbd884e168f2560a2f8e0949c063747683a9f4b56fd4546cf6ab4c2d2b6ab0
+fp,0,2,RTX 5090,79,5366,run/out/CV_f2/scores_ep3.json,d8fb453ab26c8af7e7ad2a84e67b4705462248836dd89751f5406c031e0f7d95
+fp,0,3,RTX 5090,72,3117,run/out/CV_f3/scores_ep3.json,ededd01b04df617fa3225d335c91c5bf1077524146d60751bb725c92f56ed8b5
+fp,0,4,RTX 5090,78,4769,run/out/CV_f4/scores_ep3.json,9dcba6fdd5911ef5e405a3bec49726c7bb7a902a5f4793cc09f0b058626e5925
+fp,1,0,RTX 5090,78,5961,run/out/CVs1_f0/scores_ep3.json,9cc8d3ba6c9e7d9b308964914de1ce81a3a9af2061b1b747cbc66c2b58abf0fe
+fp,1,1,RTX 5090,77,6516,run/out/CVs1_f1/scores_ep3.json,0c990e3d848ca5f77088d53eaf3e8e2ebf7b3d32f410bef3dc1a6fae0fb9e506
+fp,1,2,RTX 5090,79,5366,run/out/CVs1_f2/scores_ep3.json,f7b2f2221195c7d67f9e2838ef569a673e286a647a9cede0a94780adbab933e6
+fp,1,3,RTX 5090,72,3117,run/out/CVs1_f3/scores_ep3.json,5d886994086f1f914243d10bb25324ff037c3e1e9bb3765dc1b2aa8d09d33342
+fp,1,4,RTX 5090,78,4769,run/out/CVs1_f4/scores_ep3.json,099783eb3a77864bf2453a4d4942cdd169fe3ffb76b7a5088a24295e04ea7b0b
+fp,2,0,A100,78,5961,camera_ready/saved/fp_s2_f0.json,8f3b463c83cbd553d6ce89431b2fe75f888a71353a550dbaa76b2299d167e172
+fp,2,1,A100,77,6516,camera_ready/saved/fp_s2_f1.json,8760d4bfb0c4201b65eb2ec65e114701407492a998cb739d643754422d07f694
+fp,2,2,A100,79,5366,camera_ready/saved/fp_s2_f2.json,3d8755a6d4e0795c5de8f3254863141a3118fcef4a7d1c9008dd5a87a66f6217
+fp,2,3,A100,72,3117,camera_ready/saved/fp_s2_f3.json,6cd10d51760fbeba2a0b1868defe96ac3b648596d658d55caa81570ed2de499f
+fp,2,4,A100,78,4769,camera_ready/saved/fp_s2_f4.json,805ea05100686256d75abb1bd6e0c168301e30899088a09169f3df48c1c88029
+bce,0,0,RTX 5090,78,5961,run/out/CVbce_f0/scores_ep3.json,0c78f7aabd674d5b320861228c373f5ef6a14ae4e792527242bab6749fee350a
+bce,0,1,RTX 5090,77,6516,run/out/CVbce_f1/scores_ep3.json,427ce85d25eb338ddbbbf4e872096c578a6aae607e9d241e466dc2189a6f566d
+bce,0,2,RTX 5090,79,5366,run/out/CVbce_f2/scores_ep3.json,97090e672e903b2d1b1b4c0372124c0b175463f9d3ecc2d8fd0be94f9803c44f
+bce,0,3,RTX 5090,72,3117,run/out/CVbce_f3/scores_ep3.json,c0da8cc3cf19fa8c412aa45b190feeca853a0aeecb021228cfa834176e154061
+bce,0,4,RTX 5090,78,4769,run/out/CVbce_f4/scores_ep3.json,f4a9af04ea198ae51b7a24b52d8d4b7ce77a056ba6cf91ac6ee37dbff0f9e602
+bce,1,0,A100,78,5961,camera_ready/saved/bce_s1_f0.json,3cdd3fcca960aebdb15ef5e7030a85922eb9e1f01cb8bf14e386f831ab8c9f79
+bce,1,1,A100,77,6516,camera_ready/saved/bce_s1_f1.json,d860f9145550b1f43c7249b554c5bc52a1fa3ed59fa47c676fdf4ed3c21e0380
+bce,1,2,A100,79,5366,camera_ready/saved/bce_s1_f2.json,2357515d1cae2ebf8f55556d17bb08f2d36300fa4e16500e6e91747bf724593d
+bce,1,3,A100,72,3117,camera_ready/saved/bce_s1_f3.json,0424d6b3e2a93e0cb09782233ca6b733c7d3830b62d99f29c2c63bb1f10790f5
+bce,1,4,A100,78,4769,camera_ready/saved/bce_s1_f4.json,db88de4f2dd70c044d0ab31c3a600ee04e350f78c6d76860d37bbae717febe5c
+bce,2,0,A100,78,5961,camera_ready/saved/bce_s2_f0.json,02ae46de9799400feba3b22dc7408940d245ae1ec71eb7c56a313458a96f87de
+bce,2,1,A100,77,6516,camera_ready/saved/bce_s2_f1.json,b25d2bc0415424a5458cdb1cf8e77af187498793c372d9107098c42d26bd7bd5
+bce,2,2,A100,79,5366,camera_ready/saved/bce_s2_f2.json,284a371d90180c5a6dea3a8c54f849d79b5ff69451453bcd8ad38b9e9b0e4ad6
+bce,2,3,A100,72,3117,camera_ready/saved/bce_s2_f3.json,cc3a2911cb15b499c392a2353e858d491860351ede36a890b6b030654112f84f
+bce,2,4,A100,78,4769,camera_ready/saved/bce_s2_f4.json,5541efa6bdaeabbf5bb4b76214195a8c41e91d054f8c4bb828cdbb3cfa7c7ed4
